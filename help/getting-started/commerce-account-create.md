@@ -174,7 +174,7 @@ A [!DNL Commerce] organization is the entity in Adobe Experience League Support 
   - Confirm that you selected the correct organization.
   - Confirm that your account has the required support entitlement.
   - If both are correct, contact Support or the account owner to investigate the association between your account and the organization.
-- If your support entitlement is inactive or expired, you cannot submit support cases until the entitlement is active again.
+- If the license has expired, support entitlements are unavailable until the license is renewed.
 - If the license is rebooked under a new contract or transferred to a different organization, the new License Owner must link their Adobe ID to the MAGE ID associated with the new license and grant Shared Access again. Shared Access from the previous MAGE ID does not carry over automatically.
 
   If the rebooking also created a new [!DNL Commerce] organization, users must submit support cases under the new organization because the previous organization no longer accepts new cases.
