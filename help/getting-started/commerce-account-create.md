@@ -181,7 +181,7 @@ A [!DNL Commerce] organization is the entity in Adobe Experience League Support 
 
 ## Share access to your [!DNL Commerce] account {#providing-shared-access-to-your-commerce-account}
 
-Account owners can grant Shared Access to trusted employees and service providers to use resources like Support, Downloads, and the Security Tool, including opening and tracking support cases. Shared Access provides limited access to your [!DNL Commerce] account. It does not transfer ownership or grant Cloud Console project access.
+Account owners can grant Shared Access to trusted employees and service providers to work with support and account-related functions including opening and tracking support cases. Shared Access provides limited access to your [!DNL Commerce] account. It does not transfer ownership or grant Cloud Console project access.
 
 - If you are not the account owner, [create your [!DNL Commerce] account](#create-a-commerce-account) before asking the account owner to grant Shared Access.
 
