@@ -38,7 +38,7 @@ topic_v2:
 ---
 # Create and access your [!DNL Commerce] account
 
-For Adobe Commerce projects deployed on cloud infrastructure or on-premises, a [!DNL Commerce] account is your central access point for managing Adobe Commerce services. From the account dashboard, you can view subscriptions, manage [!DNL Commerce] Services API keys, review historical billing information, and collaborate with other users in your organization.
+A [!DNL Commerce] account is your central access point for managing Adobe Commerce services for Adobe Commerce projects deployed on cloud infrastructure or on-premises. From the account dashboard, you can view subscriptions, manage [!DNL Commerce] Services API keys, review historical billing information, and collaborate with other users in your organization.
 
 Two identifiers are involved when you access a [!DNL Commerce] account:
 
