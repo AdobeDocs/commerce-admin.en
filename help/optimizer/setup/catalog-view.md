@@ -1,6 +1,6 @@
 ---
 title: Catalog Views
-description: Learn what catalog views are and how to create them to organize your product catalog by business structure, policies, and pricing.
+description: Learn what catalog views are and how to create them for B2C and B2B projects to organize your product catalog by business structure, policies, and pricing.
 role: Admin, Developer
 recommendations: noCatalog
 badgeSaas: label="SaaS only" type="Positive" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Applies to Adobe Commerce as a Cloud Service instances provisioned with CCDM only (Adobe-managed SaaS infrastructure)."
