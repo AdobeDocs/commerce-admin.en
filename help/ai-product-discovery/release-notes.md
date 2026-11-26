@@ -19,6 +19,14 @@ These release notes cover updates to catalog enrichment and PDP enrichment, incl
 
 Version 2.1.3 combines product detail page enrichment with catalog enrichment into a new Admin menu item called **AI Product Discovery**. In addition, support extends to [!DNL Adobe Commerce as a Cloud Service].
 
+### New features {#new-features-2-1-3}
+
+![New](../assets/new.svg) **Product details page enrichment is generally available**—The **[!UICONTROL Product Details Page Enrichment]** menu item and page title no longer carry the *(Beta)* label.
+
+### Fixes and improvements {#fixes-2-1-3}
+
+![Fixed issue](../assets/fix.svg) **[!DNL Adobe Brand Visibility] naming**—On the product edit page, the checkbox under an enriched attribute now reads **[!UICONTROL Override Adobe Brand Visibility provided]** *attribute* instead of naming LLM Optimizer. Only the text changes: permissions, form fields, and integrations are unaffected.
+
 ## Release 2.1.2 {#release-2-1-2}
 
 *October 22, 2026*
