@@ -13,7 +13,7 @@ These release notes cover updates to catalog enrichment and PDP enrichment, incl
 
 ## Release 2.1.3 {#release-2-1-3}
 
-*November 30, 2026*
+*November 26, 2026*
 
 [!BADGE Supported]{type=Informative tooltip="Supported"} [!DNL Adobe Commerce] 2.4.9, 2.4.8, and 2.4.7 on PHP 8.3 to 8.5. [!DNL Adobe Commerce as a Cloud Service]
 
