@@ -128,11 +128,7 @@ After you install the catalog enrichment and catalog services extensions, the ca
 
 >[!NOTE]
 >
->The **[!UICONTROL AI Product Discovery]** menu also lists **[!UICONTROL Product Details Page Enrichment (Beta)]**. Product details page enrichment is in beta and is not yet generally available.
-
->[!NOTE]
->
->The **[!UICONTROL AI Product Discovery]** menu also lists **[!UICONTROL Product Details Page Enrichment (Beta)]**. Product details page enrichment is in beta and is not yet generally available.
+>The **[!UICONTROL AI Product Discovery]** menu also lists **[!UICONTROL Product Details Page Enrichment]**, where you review enrichment suggestions for product detail pages.
 
 ### Configure catalog enrichment {#configure-catalog-enrichment}
 

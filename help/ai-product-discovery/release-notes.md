@@ -13,11 +13,19 @@ These release notes cover updates to catalog enrichment and PDP enrichment, incl
 
 ## Release 2.1.3 {#release-2-1-3}
 
-*November 30, 2026*
+*November 26, 2026*
 
 [!BADGE Supported]{type=Informative tooltip="Supported"} [!DNL Adobe Commerce] 2.4.9, 2.4.8, and 2.4.7 on PHP 8.3 to 8.5. [!DNL Adobe Commerce as a Cloud Service]
 
 Version 2.1.3 combines product detail page enrichment with catalog enrichment into a new Admin menu item called **AI Product Discovery**. In addition, support extends to [!DNL Adobe Commerce as a Cloud Service].
+
+### New features {#new-features-2-1-3}
+
+![New](../assets/new.svg) **Product details page enrichment is generally available**.
+
+### Fixes and improvements {#fixes-2-1-3}
+
+![Fixed issue](../assets/fix.svg) **[!DNL Adobe Brand Visibility] naming**—On the product edit page, the checkbox under an enriched attribute now reads **[!UICONTROL Override Adobe Brand Visibility provided]**.
 
 ## Release 2.1.2 {#release-2-1-2}
 
