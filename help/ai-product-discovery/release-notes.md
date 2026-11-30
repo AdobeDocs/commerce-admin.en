@@ -21,7 +21,7 @@ Version 2.1.3 combines product detail page enrichment with catalog enrichment in
 
 ### New features {#new-features-2-1-3}
 
-![New](../assets/new.svg) **Product details page enrichment is generally available**—The **[!UICONTROL Product Details Page Enrichment]** menu item and page title no longer carry the *(Beta)* label.
+![New](../assets/new.svg) **Product details page enrichment is generally available**.
 
 ### Fixes and improvements {#fixes-2-1-3}
 
