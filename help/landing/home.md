@@ -47,7 +47,7 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 nudge: true
-last-update: 2026-11-03
+last-update: 2026-12-02
 ---
 # <!-- use banner as heading -->![Admin documentation](./assets/banner-user-home.png) {#documentation}
 
@@ -63,7 +63,7 @@ For a list of the advanced capabilities included with Adobe Commerce, see [Comme
 
 ## Magento Open Source code base
 
-Magento Open Source is the code base that Adobe officially contributes to and ensures compatibility for transition to Adobe Commerce. This code base is part of Adobe's initiative to empower individual developers and foster small businesses who aspire to grow fast. 
+Magento Open Source is the code base that Adobe officially contributes to and ensures compatibility for transition to Adobe Commerce. This code base is part of Adobe's initiative to empower individual developers and foster small businesses who aspire to grow fast.
 
 ## Admin User Guides
 
@@ -81,7 +81,7 @@ Magento Open Source is the code base that Adobe officially contributes to and en
 <tr>
   <td valign="top">
       <img alt="Adobe Commerce B2B" src="./assets/icon-building.svg" width="40" height="40"/></td>
-   <td valign="top"><a href="../b2b/guide-overview.md"><strong>Adobe Commerce B2B</strong></a> [!BADGE PaaS only]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Applies to Adobe Commerce on Cloud projects (Adobe-managed PaaS infrastructure) and on-premises projects only."}
+   <td valign="top"><a href="../b2b/guide-overview.md"><strong>Adobe Commerce B2B</strong></a>
     <div><em>This feature set is designed to meet the needs of sellers (merchants) whose customers are primarily companies—possibly with complex organizational structures and multiple staff members with various roles and levels of buying permission.</em>
     <br></div>
   </td>
@@ -102,10 +102,26 @@ Magento Open Source is the code base that Adobe officially contributes to and en
   </td>
 </tr>
 <tr>
+  <td valign="top">
+    <img alt="Merchandising Services" src="./assets/icon-merchandising-ccdm.svg" width="40" height="40"/>
+  </td>
+  <td valign="top">
+    <a href="../optimizer/overview.md"><strong>Merchandising Services with the Composable Catalog Data Model (CCDM)</strong></a> [!BADGE SaaS only]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Applies to Adobe Commerce as a Cloud Service instances provisioned with CCDM only (Adobe-managed SaaS infrastructure)."}
+    <div><em>Configure catalog views and policies, manage merchandising rules and recommendations, review storefront performance, and monitor catalog synchronization in Commerce Admin.</em></div>
+  </td>
+</tr>
+<tr>
     <td valign="top">
        <img alt="Merchandising and Promotions" src="./assets/icon-labels.svg" width="40" height="40"/></td>
    <td valign="top"><a href="../merchandising-promotions/guide-overview.md"> <strong>Merchandising and Promotions</strong></a>
     <div><em>Create targeted promotions and opportunities for customer engagement that turn shoppers into buyers. Manage customer relationships by supporting post-purchase activities and offering special discounts to returning customers. Learn best practices and techniques that support your SEO initiatives.</em></div>
+  </td>
+</tr>
+<tr>
+    <td valign="top">
+       <img alt="AI Product Discovery" src="./assets/icon-color-wheel.svg" width="40" height="40"/></td>
+   <td valign="top"><a href="../ai-product-discovery/guide-overview.md"> <strong>AI Product Discovery</strong></a>
+    <div><em>Learn how [!DNL Adobe Commerce] Catalog enrichment and PDP enrichment address gaps in structured product data and shopper-focused copy for AI product discovery.</em></div>
   </td>
 </tr>
 <tr>

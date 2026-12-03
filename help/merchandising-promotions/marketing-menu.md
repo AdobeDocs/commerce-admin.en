@@ -1,6 +1,6 @@
 ---
 title: "[!UICONTROL Marketing] menu"
-description: The Commerce Admin includes the [!UICONTROL Marketing] menu, which provides access tools for managing promotions, communications, SEO, and user-generated content.
+description: The Commerce Admin includes the [!UICONTROL Marketing] menu, which provides tools for managing promotions, communications, SEO, and user-generated content.
 exl-id: fc0e554b-1bff-45da-bd6f-73e9b1a4fdef
 TQID: https://experienceleague.adobe.com/UZFSZIsLZvPv50Cg8xmpJ0oW7WEfYvcHEiedDhO2qc0
 product_v2:
@@ -47,6 +47,8 @@ The [!UICONTROL Marketing] menu provides access tools for managing promotions, c
 
 >[!ENDTABS]
 
+{{ccdm-merchandising-note}}
+
 ## Display the [!UICONTROL Marketing] menu
 
 On the _Admin_ sidebar, click **[!UICONTROL Marketing]**.
@@ -78,7 +80,5 @@ Customize all notifications sent from your store. Create [newsletters](newslette
 Analyze [search terms](../catalog/search-terms.md) and [synonyms](../catalog/search-terms.md#search-synonyms) to help customers find products in the store, manage [meta data](meta-data.md), and create a [site map](sitemap-xml.md). Use [redirects](url-rewrite.md) to manage URL changes and avoid broken links.
 
 ### [!UICONTROL User Content]
-
-[!BADGE PaaS only]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Applies to Adobe Commerce on Cloud projects (Adobe-managed PaaS infrastructure) and on-premises projects only."}
 
 Incorporate user-generated [product reviews](product-reviews.md) to create a sense of community and increase sales.
