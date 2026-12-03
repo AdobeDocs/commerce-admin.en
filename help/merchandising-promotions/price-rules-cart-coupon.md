@@ -219,11 +219,17 @@ After creating a [cart price rule](price-rules-cart.md), you can manually add cu
 
 1. On the _Admin_ sidebar, go to **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_ > **[!UICONTROL Cart Price Rules]** and select the rule you want to add custom coupon codes to.
 
-1. Expand the **[!UICONTROL Manage Coupon Codes]** section, and click **[!UICONTROL Add Coupon Code]**.
+1. Expand the **[!UICONTROL Manage Coupon Codes]** section, and click **[!UICONTROL Add Custom Coupon]**.
+
+   The grid includes an **[!UICONTROL Expiration]** column that shows each coupon's expiration date in the store time zone. You can filter and sort the grid by this column.
 
    ![custom coupon codes](./assets/custom-coupon-codes.png){width="600" zoomable="yes"}
 
-1. In the **[!UICONTROL Add Custom Coupon]** dialog, enter the coupon code you want to use for the cart price rule and click **[!UICONTROL Save]**.
+1. In the **[!UICONTROL Add Custom Coupon]** dialog, enter the coupon code you want to use for the cart price rule.
+
+1. (Optional) If **[!UICONTROL Use individual coupon expiration dates]** is turned on for the rule, use the _Calendar_ (![Calendar icon](../assets/icon-calendar.png)) to choose an **[!UICONTROL Expiration Date]** for the coupon. The date and time are in the store time zone. Leave the field empty for a coupon without its own expiration date.
+
+1. Click **[!UICONTROL Save]**.
 
    ![add coupon codes](./assets/add-custom-coupon.png){width="600" zoomable="yes"}
 
@@ -231,7 +237,7 @@ After creating a [cart price rule](price-rules-cart.md), you can manually add cu
 
 To delete custom coupon codes, select the codes to delete in the grid and then select **[!UICONTROL Delete]** from the **[!UICONTROL Actions]** selector.
 
-To edit custom coupon codes or see usage details, click **[!UICONTROL Edit]** in the **[!UICONTROL Actions]** column.
+To edit custom coupon codes, change their expiration dates, or see usage details, click **[!UICONTROL Edit]** in the **[!UICONTROL Actions]** column.
 
 <InlineAlert variant="info" slots="text"/>
 
@@ -239,9 +245,26 @@ The main coupon code that belongs to the cart price rule cannot be edited or del
 
 ![edit coupon codes](./assets/edit-coupon-code.png){width="600" zoomable="yes"}
 
+When you export coupon codes, the file includes an `Expiration (UTC)` column with the expiration date of each coupon in UTC.
+
+#### Coupon expiration dates
+
+By default, all coupon codes of a cart price rule expire at the rule's **[!UICONTROL To]** date. To end individual custom coupon codes at different times (for example, a code for an email campaign that ends earlier than a code for social media), turn on **[!UICONTROL Use individual coupon expiration dates]** in the [rule settings](price-rules-cart-create.md#step-1-add-a-rule). This option is available for rules with **[!UICONTROL Coupon]** set to `Specific Coupon` and **[!UICONTROL Use Auto Generation]** turned off.
+
+![Use individual coupon expiration dates](./assets/price-rule-cart-coupon-settings-ee.png){width="600" zoomable="yes"}
+
+When the option is turned on:
+
+- Each custom coupon code stops working at its own expiration date or at the rule's **[!UICONTROL To]** date, whichever comes first. An expiration date that is later than the rule's **[!UICONTROL To]** date has no effect.
+- A coupon code without an expiration date follows the rule's **[!UICONTROL From]** and **[!UICONTROL To]** dates.
+- Expiration dates in the past cannot be saved.
+- The main coupon code of the rule does not have its own expiration date.
+
+When the option is turned off (default), coupon expiration dates are stored but not enforced, and all coupon codes follow the rule's dates.
+
 #### Bulk import custom coupon codes
 
-If you have a list of pre-defined coupon codes, you can attach them to the cart price rule from a CSV file instead of adding each code individually. The CSV file should consist of a single column with the coupon codes.
+If you have a list of pre-defined coupon codes, you can attach them to the cart price rule from a CSV file instead of adding each code individually. The CSV file can consist of a single column with the coupon codes, or include an optional expiration date for each code.
 
 1. On the _Admin_ sidebar, go to **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_ > **[!UICONTROL Cart Price Rules]** and select the rule you want to import custom coupon codes into.
 
@@ -263,6 +286,28 @@ If you have a list of pre-defined coupon codes, you can attach them to the cart 
    | Duplicate codes | Not allowed within the same file |
 
    {style="table-layout:auto"}
+
+   To set expiration dates, add a header row with a `code` column and an `expiration_date` column. A file with more than one column must include a header row. Other columns are ignored.
+
+   | Column | Description |
+   |--------|-------------|
+   | `code` | Required. The coupon code. |
+   | `expiration_date` | Optional. The expiration date in UTC, in the `YYYY-MM-DD` or `YYYY-MM-DD HH:MM:SS` format. A date without a time expires at the end of that day (`23:59:59` UTC). Leave the value empty for a coupon without its own expiration date. |
+
+   {style="table-layout:auto"}
+
+   Example:
+
+   ```csv
+   code,expiration_date
+   NEWSLETTER10,2027-04-15
+   INFLUENCER10,2027-04-30 18:00:00
+   VIP10,
+   ```
+
+   >[!NOTE]
+   >
+   >Expiration dates are enforced only when **[!UICONTROL Use individual coupon expiration dates]** is turned on for the rule. When the option is turned off, the dates are imported but not enforced, and the import result displays a notice. If the option is turned on, rows with a date in the past are not imported and are reported as invalid. Rows with an invalid date format are also not imported. Codes that already exist are skipped, and their expiration dates are not updated.
 
    After the file is selected, the dialog displays a **[!UICONTROL Preview]** that shows the number of codes ready to import and a sample of the first codes from the file.
 
