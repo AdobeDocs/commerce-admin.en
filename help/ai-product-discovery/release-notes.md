@@ -11,6 +11,22 @@ These release notes cover updates to catalog enrichment and PDP enrichment, incl
 ![Fixed issue](../assets/fix.svg) Fixes and improvements
 ![Known issue](../assets/bug.svg) Known issues
 
+## Release 2.1.4 {#release-2-1-4}
+
+*December 8, 2026*
+
+[!BADGE Supported]{type=Informative tooltip="Supported"} [!DNL Adobe Commerce] 2.4.9, 2.4.8, and 2.4.7 on PHP 8.3 to 8.5.
+
+Version 2.1.4 fixes signing in with an Adobe ID when the Admin is served from a different host or port than the store base URL.
+
+### Fixes and improvements {#fixes-2-1-4}
+
+![Fixed issue](../assets/fix.svg) **Adobe ID sign-in on a custom Admin URL**—Signing in with an Adobe ID no longer fails with *This page must be opened by the catalog-enrichment component* when the Admin is served from a different host or port than the store base URL, for example on a custom Admin URL. No configuration changes are required.
+
+>[!IMPORTANT]
+>
+>If your theme overrides the `app.phtml` template of the catalog enrichment extension, update it to pass the request to `CommerceServicesConfig::getCommerceBaseUrl()`, as the extension template does. Without that change, the catalog enrichment page fails to load after the upgrade.
+
 ## Release 2.1.3 {#release-2-1-3}
 
 *November 26, 2026*
