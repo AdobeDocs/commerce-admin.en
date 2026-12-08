@@ -15,6 +15,10 @@ Product discovery is how shoppers find and evaluate products that meet their nee
 
 ## Why product discovery matters
 
+Watch the following video to learn why product discovery matters and how you can use Adobe Commerce to improve how AI agents access, understand, and match products to shopper intent.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3492287)
+
 Shoppers often describe a need, use, or preference rather than search for an exact product name or technical attribute. To match those requests with relevant products, AI agents need product information that is both structured and meaningful to shoppers.
 
 When product records are incomplete, inconsistent, or focused only on technical specifications, agents may have difficulty understanding which products fit a shopper's intent. Shoppers can miss relevant products, and merchants may need to spend time correcting and enriching catalog content manually.
