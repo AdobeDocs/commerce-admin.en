@@ -221,13 +221,13 @@ After creating a [cart price rule](price-rules-cart.md), you can manually add cu
 
 1. Expand the **[!UICONTROL Manage Coupon Codes]** section, and click **[!UICONTROL Add Custom Coupon]**.
 
-   The grid includes an **[!UICONTROL Expiration]** column that shows each coupon's expiration date in the store time zone. You can filter and sort the grid by this column.
+   The grid includes an **[!UICONTROL Expiration]** column that shows each coupon's expiration date in the store's time zone. You can filter and sort the grid by this column.
 
    ![custom coupon codes](./assets/custom-coupon-codes.png){width="600" zoomable="yes"}
 
 1. In the **[!UICONTROL Add Custom Coupon]** dialog, enter the coupon code you want to use for the cart price rule.
 
-1. (Optional) If **[!UICONTROL Use individual coupon expiration dates]** is turned on for the rule, use the _Calendar_ (![Calendar icon](../assets/icon-calendar.png)) to choose an **[!UICONTROL Expiration Date]** for the coupon. The date and time are in the store time zone. Leave the field empty for a coupon without its own expiration date.
+1. (Optional) If **[!UICONTROL Use individual coupon expiration dates]** is enabled for the rule, use the _Calendar_ (![Calendar icon](../assets/icon-calendar.png)) to choose an **[!UICONTROL Expiration Date]** for the coupon. The date and time are in the store's time zone. Leave the field empty for a coupon without its own expiration date.
 
 1. Click **[!UICONTROL Save]**.
 
@@ -260,7 +260,7 @@ When the option is turned on:
 - Expiration dates in the past cannot be saved.
 - The main coupon code of the rule does not have its own expiration date.
 
-When the option is turned off (default), coupon expiration dates are stored but not enforced, and all coupon codes follow the rule's dates.
+When the option is disabled, coupon expiration dates are stored but not enforced, and all coupon codes follow the rule's dates.
 
 #### Bulk import custom coupon codes
 
@@ -307,7 +307,9 @@ If you have a list of pre-defined coupon codes, you can attach them to the cart 
 
    >[!NOTE]
    >
-   >Expiration dates are enforced only when **[!UICONTROL Use individual coupon expiration dates]** is turned on for the rule. When the option is turned off, the dates are imported but not enforced, and the import result displays a notice. If the option is turned on, rows with a date in the past are not imported and are reported as invalid. Rows with an invalid date format are also not imported. Codes that already exist are skipped, and their expiration dates are not updated.
+   >Expiration dates are enforced only when **[!UICONTROL Use individual coupon expiration dates]** is enabled for the rule. When the option is disabled, the dates are imported but not enforced, and the import result displays a notice. 
+   >
+   >Rows with a date in the past are not imported and are reported as invalid. Rows with an invalid date format are also not imported. Codes that already exist are skipped, and their expiration dates are not updated.
 
    After the file is selected, the dialog displays a **[!UICONTROL Preview]** that shows the number of codes ready to import and a sample of the first codes from the file.
 
