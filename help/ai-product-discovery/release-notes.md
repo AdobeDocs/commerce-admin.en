@@ -21,7 +21,9 @@ Version 2.1.4 fixes signing in with an Adobe ID when the Admin is served from a 
 
 ### Fixes and improvements {#fixes-2-1-4}
 
-![Fixed issue](../assets/fix.svg) **Adobe ID sign-in on a custom Admin URL**—Signing in with an Adobe ID no longer fails with *This page must be opened by the catalog-enrichment component* when the Admin is served from a different host or port than the store base URL, for example on a custom Admin URL. No configuration changes are required.
+![Fixed issue](../assets/fix.svg) **Adobe ID sign-in on a custom Admin URL**—Signing in with an Adobe ID no longer fails with the error `This page must be opened by the catalog-enrichment component` when the Admin is served from a different host or port than the store base URL, for example on a custom Admin URL. No configuration changes are required.
+
+![Fixed issue](../assets/fix.svg)**Adobe ID sign-in on a custom Admin URL**—You can now sign in with your Adobe ID when the Admin URL uses a different host or port than the store’s base URL. Previously, sign-in failed with the error `This page must be opened by the catalog-enrichment component.` No configuration changes are required.
 
 >[!IMPORTANT]
 >
