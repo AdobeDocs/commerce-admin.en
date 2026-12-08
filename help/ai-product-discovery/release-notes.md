@@ -25,7 +25,7 @@ Version 2.1.4 fixes signing in with an Adobe ID when the Admin is served from a 
 
 >[!IMPORTANT]
 >
->If your theme overrides the `app.phtml` template of the catalog enrichment extension, update it to pass the request to `CommerceServicesConfig::getCommerceBaseUrl()`, as the extension template does. Without that change, the catalog enrichment page fails to load after the upgrade.
+>If your theme overrides the `app.phtml` template of the catalog enrichment extension, update your theme to pass the request to `CommerceServicesConfig::getCommerceBaseUrl()`, as the extension template does. Without that change, the catalog enrichment page fails to load after the upgrade.
 
 ## Release 2.1.3 {#release-2-1-3}
 
