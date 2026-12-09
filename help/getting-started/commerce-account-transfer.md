@@ -34,6 +34,10 @@ topic_v2:
 
 As business responsibilities change, you might need to transfer your Adobe Commerce account to a new owner or to another email address. This transfer requires a change to the primary user email associated with the account.
 
+>[!NOTE]
+>
+>This process applies only to standard user-to-user transfers within an existing organization. If you have signed a new contract or your company has undergone a reorganization, merger, or acquisition, do not follow the steps below - [submit a support request](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) with your contract details so Adobe Commerce Support can evaluate your account structure.
+
 The following information describes the process for transferring an Adobe Commerce account (MAGEID). It does not include changes to Adobe Commerce on cloud infrastructure project ownership or [!DNL New Relic] ownership. For more information about cloud project access, see [Manage user access](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/user-access) in the _Commerce on Cloud Infrastructure Guide_.
 
 >[!IMPORTANT]
@@ -194,11 +198,14 @@ After the new owner successfully configures their Adobe ID with the original ema
 
 After the new owner verifies the email address, continue to [Final steps](#final-steps) so that Adobe Commerce Support can update account records such as the [[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/) profile.
 
-## Need help with your account transfer?**
+## **Need help with your account transfer?**
 
-If none of the transfer types above match your situation, or you can’t access the current owner’s email address, submit an Adobe Commerce Support ticket.
+Submit an Adobe Commerce Support ticket if any of the following apply:
+* You have a new contract or your company underwent a reorganization, merger, or acquisition.
+* None of the transfer types above match your situation.
+* You cannot access the current owner’s email address and your IT team cannot set up email forwarding.
 
-In your request, explain which transfer type does not apply and whether the current owner’s email is accessible. Include the current and new owner’s MAGEIDs, Adobe IDs, and associated email addresses, if known. Adobe Support can review your situation and advise you on next steps.
+In your [support request](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case), include your contract details (if applicable), explain why the standard transfer types do not apply, and provide the current and new owners' MAGEIDs, Adobe IDs, and associated email addresses.
 
 ## Final steps
 
