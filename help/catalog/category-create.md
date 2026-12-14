@@ -49,7 +49,7 @@ Use these best practices when you plan and create categories.
 
 ### Category structure
 
-The structure of the categories in the main menu can impact customer experience and performance. As a best practice, you should identify one over-arching top-level category, and avoid having other categories with the same name. For example, rather than having multiple categories for "Kids" organized under different departments, such as `Clothing/Kids`, `Shoes/Kids`, `Accessories/Kids`. It can be more efficient to make the top-level parent category `Kids`, and then create subcategories as needed below. Be consistent with the category structure, and use the same approach for all product types in your catalog.
+The structure of the categories in the main menu can impact customer experience and performance. As a best practice, identify one over-arching top-level category, and avoid having other categories with the same name. For example, rather than having multiple categories for "Kids" organized under different departments, such as `Clothing/Kids`, `Shoes/Kids`, `Accessories/Kids`. It can be more efficient to make the top-level parent category `Kids`, and then create subcategories as needed below. Be consistent with the category structure, and use the same approach for all product types in your catalog.
 
 ### Business rules and automation
 
@@ -59,7 +59,7 @@ Consider the category structure and available attribute values when using busine
 - `[Category Path: Men/Shirts/Polos]`
 - `[Child Category: Polos]`
 
-It is important to clearly define categorical relationships, such as:
+It is important to define categorical relationships clearly, such as:
 
 - parent category
 - sub category
@@ -77,7 +77,7 @@ Also define any associated keywords and attributes, such as:
 
 1. On the _Admin_ sidebar, go to **[!UICONTROL Catalog]** > **[!UICONTROL Categories]**.
 
-1. Set **[!UICONTROL Store View]** to determine where the new category is to be available.
+1. To determine where the new category is to be available, set **[!UICONTROL Store View]**.
 
 1. In the category tree, select the parent category of the new category.
 
@@ -143,7 +143,7 @@ Also define any associated keywords and attributes, such as:
 
 1. For the **[!UICONTROL Available Product Listing Sort By]** options, select one or more of the available values to be available for customers to sort the list. This setting does not apply to the [!DNL Live Search] [Product Listing Page Widget](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling).
 
-   By default, all available values are included. Deselect the **[!UICONTROL Use All]** checkbox to change the selections. For example, the values might include:
+   By default, all available values are included. To change the selections, deselect the **[!UICONTROL Use All]** checkbox. For example, the values might include:
 
    - `Position`
    - `Product Name`
@@ -213,7 +213,22 @@ Also define any associated keywords and attributes, such as:
 
    ![Category permissions](./assets/category-create-permissions.png){width="600" zoomable="yes"}
 
-## Step 8: Complete the design settings
+## Step 8: Assign custom attribute values
+
+Category attributes add fields that you can use to store information that is specific to a category.
+For more information about creating these attributes, see [Category attributes](categories-attributes.md).
+
+1. Expand ![Expansion selector](../assets/icon-display-expand.png) the **[!UICONTROL Custom Attributes]** section.
+
+1. Enter or select a value for each attribute:
+
+   - Enter text in a [!UICONTROL Text Field] or [!UICONTROL Text Area].
+   - Select `Yes` or `No` for a [!UICONTROL Yes/No] attribute.
+   - Enter or select a date for a [!UICONTROL Date] attribute.
+
+1. Click **[!UICONTROL Save]**.
+
+## Step 9: Complete the design settings
 
 1. Expand ![Expansion selector](../assets/icon-display-expand.png) the **[!UICONTROL Design]** section.
 
