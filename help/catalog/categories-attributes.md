@@ -21,7 +21,7 @@ Category attributes provide additional fields that you can use to describe the c
 You can define a category attribute as one of the following types:
 
 * `Text Field`—A single-line field for entering text, such as a subtitle.
-* `Text Area`— A multiple-line field for entering longer text, such as a summary.
+* `Text Area`—A multiple-line field for entering longer text, such as a summary.
 * `Yes/No`—A selection with predefined `Yes` and `No` values
 * `Date`—A field for selecting or entering a date, indicating when an event occurs.
 
@@ -46,7 +46,7 @@ Use the [filter controls](../getting-started/admin-grid-controls.md) to find a c
 
 ## Create a category attribute
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Catalog]** > **[!UICONTROL Categories]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Store]** > **[!UICONTROL Category]**.
 
 1. In the upper-right corner, click **[!UICONTROL Add New Attribute]**.
 
