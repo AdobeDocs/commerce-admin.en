@@ -1,17 +1,22 @@
 ---
 title: Category attributes
 description: Create and manage category attributes in your catalog.
+autotag-review: '2026-12-14T23:47:34.083Z'
+TQID: 'https://experienceleague.adobe.com/TtBd7BGUk32u-6FIu-09zmtrYPjTV8Ow0wQIVCjYWyw'
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
 feature_v2:
+  - id: 4067ab89-2e97-5de1-8d98-de8318461a8d
+    internal-label: Products
+  - id: 58c984c2-e237-5c50-9718-500e40d1e82c
+    internal-label: Merchandising
   - id: 76cfaac4-e563-56dd-8938-708bf8b84956
     internal-label: Attributes
   - id: c18ed297-2187-4aec-affb-9d9654eca6fc
     internal-label: Catalog management
   - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
     internal-label: Configuration
-  - id: 58c984c2-e237-5c50-9718-500e40d1e82c
-    internal-label: Merchandising
-  - id: 4067ab89-2e97-5de1-8d98-de8318461a8d
-    internal-label: Products
 ---
 
 # Category attributes
@@ -46,7 +51,7 @@ Use the [filter controls](../getting-started/admin-grid-controls.md) to find a c
 
 ## Create a category attribute
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Stores]** > **[!UICONTROL Category]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Stores]** > [!UICONTROL Attributes] > **[!UICONTROL Category]**.
 
 1. In the upper-right corner, click **[!UICONTROL Add New Attribute]**.
 
