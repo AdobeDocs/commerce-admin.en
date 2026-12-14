@@ -20,10 +20,10 @@ Category attributes provide additional fields that you can use to describe the c
 
 You can define a category attribute as one of the following types:
 
-* Text Field - A single-line field for entering text, such as a subtitle.
-* Text Area - A multiple-line field for entering longer text, such as a summary.
-* Yes/No - A selection with predefined `Yes` and `No` values
-* Date - A field for selecting or entering a date, indicating when an event occurs.
+* `Text Field`—A single-line field for entering text, such as a subtitle.
+* `Text Area`— A multiple-line field for entering longer text, such as a summary.
+* `Yes/No`—A selection with predefined `Yes` and `No` values
+* `Date`—A field for selecting or entering a date, indicating when an event occurs.
 
 ## Manage category attributes
 
