@@ -46,7 +46,7 @@ Use the [filter controls](../getting-started/admin-grid-controls.md) to find a c
 
 ## Create a category attribute
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Store]** > **[!UICONTROL Category]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Stores]** > **[!UICONTROL Category]**.
 
 1. In the upper-right corner, click **[!UICONTROL Add New Attribute]**.
 
