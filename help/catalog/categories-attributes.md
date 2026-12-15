@@ -41,7 +41,7 @@ level_v2:
 >
 >This feature is available for **Adobe Commerce on cloud or on-premises** integrated with Adobe Commerce Optimizer through the [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview).
 
-Category attributes are additional fields used to describe categories in your catalog. For example, you can add fields for a category subtitle or summary. The store view configuration defines which attributes are available when you configure a category.
+Category attributes are additional fields used to describe categories in your catalog. For example, you can add fields for a category subtitle or summary. The store configuration defines which attributes are available when you configure a category.
 
 You can define a category attribute as one of the following types:
 
