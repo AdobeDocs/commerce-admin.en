@@ -1,6 +1,6 @@
 ---
 title: Catalog Views
-description: Learn what catalog views are and how to create them to organize your product catalog by business structure, policies, and pricing.
+description: Learn what catalog views are and how to create them for B2C and B2B projects to organize your product catalog by business structure, policies, and pricing.
 role: Admin, Developer
 recommendations: noCatalog
 badgeSaas: label="SaaS only" type="Positive" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Applies to Adobe Commerce as a Cloud Service instances provisioned with CCDM only (Adobe-managed SaaS infrastructure)."
@@ -68,9 +68,9 @@ Use this workflow when the B2C implementation requires catalog views to be confi
 1. Associate the relevant price books with the catalog view by [configuring price book availability](pricebooks.md).
 1. Create the catalog view.
 
-## B2B catalog views
+## Manage catalog views for B2B shard catalogs
 
-For B2B implementations, native synchronization generates catalog views, policies, and price books from the B2B configuration in Commerce Foundation. Manage the underlying B2B catalog and company relationships in Commerce Foundation rather than manually creating duplicate structures in CCDM.
+For B2B implementations, native synchronization generates catalog views, policies, and price books from the B2B company and shared catalog configuration in Commerce Foundation. Manage the underlying B2B catalog and company relationships in Commerce Foundation rather than manually creating duplicate structures in CCDM.
 
 For setup instructions, see [Create a shared catalog](../../b2b/catalog-shared-create.md) and [Assign companies to a shared catalog](../../b2b/catalog-shared-assign-companies.md).
 
