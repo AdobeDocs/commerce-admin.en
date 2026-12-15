@@ -215,6 +215,10 @@ Also define any associated keywords and attributes, such as:
 
 ## Step 8: Assign custom attribute values
 
+>[!NOTE]
+>
+>This feature is available for **Adobe Commerce on cloud or on-premises** integrated with Adobe Commerce Optimizer through the [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview).
+
 Category attributes are fields that describe categories in your catalog. For example, a category might have a subtitle or summary. The attributes available when you configure a category are determined by the store view configuration.
 For more information about creating and managing these attributes, see [Category attributes](categories-attributes.md).
 
