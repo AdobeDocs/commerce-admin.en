@@ -72,7 +72,7 @@ On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > **[!UICONTROL Invoices]**
 
 ## Create an invoice
 
-Creating an invoice for an order moves it to a state in which it cannot be canceled or changed. A new invoice page looks similar to a completed order, with some additional fields. Every activity that is related to an order is noted in the Comments section of the invoice.
+Creating an invoice registers the invoiced quantities and totals for an order. An unpaid `Pending` invoice can be canceled before payment is recorded; a `Paid` invoice requires the appropriate refund workflow instead. A new invoice page looks similar to a completed order, with some additional fields. Every activity that is related to an order is noted in the Comments section of the invoice.
 
 Normally, orders are invoiced and captured when the shipping process starts. If the method of payment is a purchase order, or if the [payment action](../configuration-reference/sales/payment-methods.md#payment-actions) is set to `Authorize and Capture`, the order is invoiced and payment is captured during checkout. You can generate an invoice with a packing slip, and also print shipping labels from your carrier account. A single order can be divided into partial shipments, which are invoiced separately, if necessary.
 
@@ -140,7 +140,7 @@ An invoice for the order must be generated before it can be printed. To view or 
 
    ![Submit Invoice - offline payment method)](./assets/invoice-submit-invoice.png){width="600" zoomable="yes"}
 
-   The status of the order changes from `Pending` to `Complete`.
+   The invoice status depends on the selected payment action. A `Paid` invoice does not necessarily mean that the order is `Complete`: an unshipped physical order remains `Processing` until its remaining fulfillment requirements are met.
 
    ![Completed invoice summary](./assets/invoice-complete.png){width="600" zoomable="yes"}
 
@@ -194,6 +194,10 @@ You can make REST calls to capture a custom amount when creating an invoice. Use
 
 Deferred invoice payment separates invoicing from payment collection. For example, you can issue an invoice for a bank transfer and record the payment after the funds arrive. This workflow uses the REST API in Adobe Commerce as a Cloud Service; it does not add an Admin control.
 
+For eligible online payment methods, the Admin already supports **[!UICONTROL Not Capture]** when creating an invoice and **[!UICONTROL Capture]** later. See [Payment actions in the Admin](../customers/refunds-customer-account.md#payment-actions-in-the-admin). The API workflow described here does not add equivalent deferred-payment or receipt-recording controls for offline or noncapturable OOPE methods.
+
+Deferral itself does not require a separate tenant opt-in. The support-enablement and regional restrictions in [Custom capture amounts](#custom-capture-amounts) apply to `custom_capture_amount`, not to `deferred_payment`.
+
 ### Create an unpaid invoice
 
 Use `POST /V1/order/{orderId}/invoice` with the optional Boolean `arguments.extension_attributes.deferred_payment` set to `true`. Replace `{orderId}` with the order ID. The following request body defers payment even though `capture` is `true`:
@@ -209,7 +213,27 @@ Use `POST /V1/order/{orderId}/invoice` with the optional Boolean `arguments.exte
 }
 ```
 
-The response is the numeric invoice ID, not an invoice object. Use this ID for the subsequent capture request.
+The response is the numeric invoice ID, not an invoice object. Use `GET /V1/invoices/{invoiceId}` to inspect the invoice and use the same ID for the subsequent capture request.
+
+To invoice only part of an order, optionally include `items` in the creation request. For example, the following body defers payment for two units of order item `154`:
+
+```json
+{
+  "items": [
+    {
+      "order_item_id": 154,
+      "qty": 2
+    }
+  ],
+  "arguments": {
+    "extension_attributes": {
+      "deferred_payment": true
+    }
+  }
+}
+```
+
+Replace `154` with an eligible order item ID, not an invoice item ID. Omitting `items` invoices the remaining invoiceable quantities.
 
 For an invoice with a positive outstanding balance, Commerce registers the invoiced quantities and totals but does not record payment or capture funds. The invoice remains `Pending` (the internal `OPEN` state) until payment is recorded. Zero-value invoices and invoices whose payment is already covered retain their existing payment behavior.
 
@@ -224,15 +248,23 @@ Use `POST /V1/invoices/{invoiceId}/capture`, replacing `{invoiceId}` with the nu
 |Payment method|Behavior|
 |---|---|
 |Capture-capable payment methods, including capture-capable out-of-process methods|Commerce uses the existing provider capture flow.|
-|Out-of-process payment methods without effective capture capability|Commerce records receipt of money already collected outside Commerce. It does not contact a payment provider.|
+|Registered out-of-process payment methods without effective capture capability|Commerce records receipt of money already collected outside Commerce. It does not contact a payment provider.|
 |Built-in offline methods without capture capability: Check / Money Order (`checkmo`), Bank Transfer (`banktransfer`), Cash on Delivery (`cashondelivery`), and Purchase Order (`purchaseorder`)|Commerce records receipt of money already collected outside Commerce. It does not contact a payment provider.|
 
 {style="table-layout:auto"}
 
 For external receipt recording, confirm that you have collected the entire invoice amount before making this request. A successful request returns the Boolean `true`, changes the invoice from `Pending` to `Paid`, and updates invoice, order, and payment accounting and history. It does not create an online capture transaction or increase online-capture totals.
 
+Equivalent existing `Pending` invoices can also qualify for external receipt recording; they do not have to have been created with `deferred_payment`. This behavior does not repair historical totals.
+
 >[!IMPORTANT]
 >
 >External receipt recording does not collect money. It settles the whole invoice and does not support partial payment within one invoice. Invoicing only part of an order is a separate operation.
 
 External receipt recording rejects duplicate settlement and ineligible invoices, including paid, canceled, zero-value, and over-balance invoices. This protection does not make the capture endpoint universally idempotent or change the existing behavior of repeated provider capture requests. A failed provider capture does not fall back to external receipt recording.
+
+### Cancel an unpaid pending invoice
+
+To cancel an eligible unpaid `Pending` invoice, open it in the Admin and use the existing **[!UICONTROL Cancel]** action. Canceling reverses the invoice's registered quantities and totals so that you can invoice those quantities again. It does not record payment.
+
+Canceling an invoice is different from voiding a payment or canceling the order. Do not use this workflow for a `Paid` invoice.
