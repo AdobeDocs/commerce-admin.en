@@ -2,8 +2,32 @@
 title: What's new
 description: This section contains the changes made in the last 60 days. Minor updates,
   such as copy editing, are excluded from this list.
-updated: Fri Dec 4 15:19:07 2026
+updated: Fri Dec 11 15:18:59 2026
 entries:
+- description: Updating the [AI Product Discovery extension](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/release-notes)
+    to version 2.1.4.
+  versions: ''
+  type: release-notes
+  date: '2026-12-08'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-admin.en/pull/984
+  merge_commit: 4d733d4aed773593fd823f64581c5a8ae272d38b
+  contributor: vmosor_adobe
+  labels:
+  - release-notes
+  - ai-reviewed
+- description: Added [individual expiration dates](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#coupon-expiration-dates)
+    for custom coupon codes in cart price rules for Adobe Commerce as a Cloud Service.
+  versions: ''
+  type: major-update
+  date: '2026-12-08'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-admin.en/pull/985
+  merge_commit: 740a9a5ae47f7498b760d4b0975b7a16b39e573e
+  contributor: commercedocs_adobe
+  labels:
+  - devops
+  - imported
+  - major-update
+  - ai-reviewed
 - description: Added documentation for search suppression rules in the _Merchandising
     Services with the Composable Catalog Data Model (CCDM) Commerce Admin Guide_.<br/>-
     Added [Search suppression rules](https://experienceleague.adobe.com/en/docs/commerce-admin/merchandising-with-ccdm/merchandising/rules/overview)

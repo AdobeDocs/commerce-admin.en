@@ -22,7 +22,7 @@ Any filterable product attribute can be used as a facet. Facets help customers f
      - In the *Facets attributes* list, choose the product attribute that you want to use as a facet and click **Add**.
      - To find a specific product attribute, enter the first few characters of the attribute name in the *Search* box. Then, click **Add**.
 
-     The facet is added to the bottom of the *Dynamic facets* list and the *Publish changes* button becomes available.
+     The facet is added to the bottom of the *Dynamic facets* list.
 
 1. If the facet you want to add cannot be found, use the [Metadata API](https://developer.adobe.com/commerce/services/reference/rest/#tag/Metadata){target="_blank"} to set the `filterable` parameter:
 
@@ -65,12 +65,8 @@ The pin changes color when clicked and is used to move the facet to either the *
 1. Find the facet in the list and click the (![More selector](/help/assets/ccdm-shared/recommendations/btn-more.png)) more selector.
 1. Click **Delete**.
 1. When prompted to confirm, click **Delete facet**.
-   The facet is removed from the storefront after the changes are published.
 
-## Publish changes
-
-1. To update the storefront with your changes, click **[!UICONTROL Publish]**.
-1. Wait about 15 minutes for the updates to appear in your store.
+   The deleted facet disappears from the storefront immediately.
 
 ## Additional information
 
