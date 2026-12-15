@@ -8,7 +8,7 @@ Each **search rule** has three main components:
 
 **Category rules** use **category selection** instead of search query conditions; intelligent ranking and manual ranking work the same way as for search, with differences called out in [Create and Manage Rules](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add).
 
-You can combine multiple conditions and actions for search rules, and schedule rules to be active for a period. Search suppression rules use query conditions to block results rather than rank products. You can also set a **default search rule** that applies when no more specific search or category rule applies.
+You can combine multiple conditions and actions for search rules, and schedule rules to be active for a period. Search suppression rules use query conditions to block results rather than rank products. Use a **default search rule** for default search ranking and a **[default category rule](#default-category-rule)** for categories without a specific category rule.
 
 ## Search suppression rules {#search-suppression-rules}
 
@@ -32,6 +32,14 @@ Products excluded by the **default search rule**, through either manual exclusio
 ## Category rules {#category-rules}
 
 **Category rules** control product order on **category pages**. You select one or more categories, then apply intelligent ranking (for example, most viewed, trending) and manual actions such as pin, boost, and bury. They do not use search query conditions. For setup steps, rule types, and how ranking applies on category versus search, see [Create and Manage Rules](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add).
+
+### Default category rule {#default-category-rule}
+
+A **Default category rule** applies ranking and merchandising logic to all categories that do not have a specific category rule. You can define a single default category rule instead of creating and maintaining a separate rule for every category. No category selector is shown, and you do not need to select categories or configure search query conditions.
+
+If a category has an explicit category rule, that rule takes precedence. Only one rule applies per category: the default category rule and a category-specific rule do not stack or cascade. Existing category rules keep their behavior.
+
+The default category rule is separate from the **default search rule** and does not require selecting or exporting an Adobe Commerce root category. Use it for a catalog-wide category strategy, such as boosting products across categories, while retaining category-specific rules for exceptions. For setup instructions, see [Create and manage a default category rule](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#default-category-rule).
 
 ## Requirements
 
@@ -62,11 +70,13 @@ When composing a complex rule, it can help to write it out with indentation to d
 
 ## Default rule
 
-You can set a **default search rule** that applies when no search term is provided, or no other search rule can be applied. If you set the default rule to "Most Purchased", then queries default to that ranking type unless superseded by a more specific search term. No search term can be set for the default rule. **Category rules** are separate: they apply only to the categories you select and do not replace the default listing rule.
+You can set a **default search rule** that applies when no search term is provided, or no other search rule can be applied. If you set the default rule to "Most Purchased", then queries default to that ranking type unless superseded by a more specific search term. No search term can be set for the default rule.
+
+For category pages, use a **[default category rule](#default-category-rule)** to define the fallback ranking and merchandising logic. A category-specific rule takes precedence over that default for its assigned categories.
 
 ## Order of precedence with multiple rules
 
-This section explains how ranking search rules apply to a shopper's query and interact with one another. Search-rule ranking does not override search suppression: when an active suppression rule matches a query, the storefront returns no products for that search. Category rules apply to selected categories. See [Create and Manage Rules](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add) for details about search, category, and default search rules.
+This section explains how ranking search rules apply to a shopper's query and interact with one another. Search-rule ranking does not override search suppression: when an active suppression rule matches a query, the storefront returns no products for that search. Category rules use separate precedence: an explicit category rule takes precedence over the default category rule, and the two rules are not combined. See [Create and Manage Rules](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add) for details about rule types.
 
 Only one search rule is applied to a search term at any one time.
 If multiple rules are found to be applicable to a search phrase, then all these rules are applied. If there is a collision between two rules---`rule 1` that boosts sku1 but `rule 2` hides the same SKU---then the most recently applied rule (`rule 2`) takes precedence.

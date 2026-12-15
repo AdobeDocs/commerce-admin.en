@@ -1,4 +1,4 @@
-Building a rule requires selecting the catalog view where the rule applies, configuring the rule description and type (search, search suppression, default search, or category), defining its conditions and ranking where applicable, testing the results if a preview is available, and publishing the rule. Search suppression rules do not show a preview.
+Building a rule requires selecting the catalog view where the rule applies, configuring the rule description and type (search, search suppression, default search, category, or default category), defining its conditions and ranking where applicable, testing the results if a preview is available, and publishing the rule. Search suppression rules do not show a preview.
 
 ## Create a rule {#create-a-rule}
 
@@ -16,8 +16,9 @@ Each rule type has an information icon in the editor with a short explanation. U
 
 | Rule type | Purpose |
 | --- | --- |
-| **Default search rule** | Default ranking and merchandising across product listings when no more specific search or category rule applies. You can only create one such rule; it cannot contain conditions. |
-| **Category rule** | Applies merchandising and ranking to a single category, controlling product order on that category page. |
+| **Default search rule** | Default ranking and merchandising for search when no more specific search rule applies. You can only create one such rule; it cannot contain conditions. |
+| **Default category rule** | Applies default ranking and merchandising to all categories without a specific category rule. You can define a single default category rule. No category selector or search query conditions are required. |
+| **Category rule** | Applies merchandising and ranking to selected categories, controlling product order on those category pages. Takes precedence over the default category rule without combining the two rules. |
 | **Search rule** | Applies merchandising and ranking when shoppers run a search that matches the rule's query conditions. |
 | **Search suppression rule** | Prevents matching search queries from returning products, so the storefront displays a search-results page with zero products. Product visibility through category navigation, merchandising pages, recommendations, and direct product URLs is not affected. |
 
@@ -26,7 +27,7 @@ In the **Build your rule** section, you define the rule name, schedule, rule typ
 1. In the **[!UICONTROL Name]** field, enter a name for the rule. All rule names must be unique.
 1. In the **[!UICONTROL Description]** field, enter a description for the rule.
 1. In the **[!UICONTROL Date range]** field, specify the date or range of dates you want the rule to be active.
-1. In the **[!UICONTROL Rule applies to]** section, select the [rule type](#rule-types) you want to use.
+1. In the **[!UICONTROL Rule type & conditions]** section, select the [rule type](#rule-types) you want to use.
 
 >[!BEGINTABS]
 
@@ -81,7 +82,7 @@ A search suppression rule blocks results for queries that match its conditions. 
 >
 >A preview is not shown for search suppression rules. Review the query conditions before publishing, then verify matching and nonmatching searches on the storefront after the rule becomes active.
 
-1. In **[!UICONTROL Rule applies to]**, select **Search suppression rule**.
+1. In **[!UICONTROL Rule type & conditions]**, select **Search suppression rule**.
 1. Select a query condition and enter the text to match:
 
    | Condition | When the query is blocked | Example |
@@ -126,7 +127,35 @@ When multiple categories have similar names, use the category path displayed wit
 
    ![Category Action Menu](/help/assets/ccdm-shared/rules/category-action-menu.png){zoomable="yes"}
 
+>[!TAB Default category rule]
+
+A default category rule provides ranking and merchandising logic for all categories without a specific category rule. Unlike a category-specific rule, it does not display a category selector. You do not need to select a root category or apply the rule to subcategories.
+
+Under **[!UICONTROL Rule type & conditions]**, select **Default category rule**, then configure the ranking and merchandising logic. Follow [Create and manage a default category rule](#default-category-rule) to publish and verify the rule.
+
+Only one rule applies per category. An explicit category rule replaces the default category rule for that category; its actions do not stack with the default rule's actions.
+
 >[!ENDTABS]
+
+### Create and manage a default category rule {#default-category-rule}
+
+Use a single **Default category rule** to establish a shared merchandising strategy without maintaining a rule for every category. The rule type's information tooltip reads: "Applies a global default ranking and merchandising logic to all categories when no more specific category rule is matched."
+
+1. Open **Merchandising** > **Merchandising Rules**.
+1. Select **All views** or the specific **Catalog view** where the rule should apply.
+1. Click **[!UICONTROL Create rule]**.
+1. Enter a unique **Name** and a **Description** that identifies the rule as the category default.
+1. Under **[!UICONTROL Rule type & conditions]**, select **Default category rule**.
+
+   No category selector is shown. The rule automatically covers categories without a specific category rule; no root-category selection or export is required.
+
+1. Configure the ranking and merchandising logic, such as an [intelligent ranking](#intelligent-ranking) strategy or [manual ranking](#manual-ranking) actions to boost products across categories.
+1. Set the **Date range**, review the configuration, and click **Save and publish**.
+1. After the rule becomes active, verify a category without an explicit rule and a category with its own rule on the storefront. The first uses the default category rule; the second uses only its category-specific rule. Allow up to 15 minutes for cached results to refresh.
+
+For example, use the default category rule to rank products by **Most viewed**, while a seasonal category uses its own rule to promote campaign products. The seasonal category does not also receive the default rule's ranking or merchandising actions.
+
+To update the default category rule, locate it in the workspace and select **More** (...) > **Edit**. Change its ranking, merchandising actions, or details, then click **Save and publish**. Edit the existing default rather than creating another. Existing category-specific rules and their behavior are unaffected.
 
 ### Create and manage search suppression rules {#search-suppression-rules}
 
@@ -136,7 +165,7 @@ Use this workflow to block search terms without changing product visibility else
 1. Select **All views** or the specific **Catalog view** where the restriction is required.
 1. Click **[!UICONTROL Create rule]**.
 1. Enter a unique **Name** and a **Description** that explains the restriction.
-1. Under **[!UICONTROL Rule applies to]**, select **Search suppression rule**.
+1. Under **[!UICONTROL Rule type & conditions]**, select **Search suppression rule**.
 1. Configure **Query is**, **Query contains**, **Query starts with**, or **Query ends with**, as described in the **Search suppression rule** tab above.
 1. Complete the [schedule and publishing steps](#schedule-publish-search-suppression).
 
@@ -168,7 +197,7 @@ Disabling a rule preserves its configuration. To change its conditions or schedu
 
 ### Intelligent ranking {#intelligent-ranking}
 
-Intelligent ranking orders products using **behavioral signals** and, where applicable, AI. It applies to **search rules**, **default search rules**, and **category rules** (category pages). For shopper **searches**, ranking also weighs **textual relevance** to the query; **category pages** do not use query text in the same way—the editor focuses on behavioral strategies.
+Intelligent ranking orders products using **behavioral signals** and, where applicable, AI. It applies to **search rules**, **default search rules**, **category rules**, and the **default category rule** (category pages). For shopper **searches**, ranking also weighs **textual relevance** to the query; **category pages** do not use query text in the same way—the editor focuses on behavioral strategies.
 
 Store owners can set strategies such as the following. Exact labels and time windows match the rule editor and differ slightly by rule type.
 
@@ -342,6 +371,8 @@ A single rule can have up to 25 attribute conditions, the same limit as manual r
 
 For search suppression rules, follow [Schedule and publish a search suppression rule](#schedule-publish-search-suppression) instead. These rules do not show a preview.
 
+For the default category rule, follow [Create and manage a default category rule](#default-category-rule), including verification on category pages with and without a specific rule.
+
 1. Examine the results of the rule in the test pane.
 1. If the rule has multiple queries, test each one that might be affected by the rule.
 1. When complete, click **Save and publish**.
@@ -435,7 +466,7 @@ This option provides a quick way to see all the rule parameters, while staying o
 | Field | Description |
 | --- | --- |
 | Name | The name of the rule. Rule names must be unique. |
-| Rule Type | **Default search rule**, **Query** (specific search conditions), **Search suppression rule** (blocks matching queries), or **Category** (category pages), depending on **Rule applies to**. |
+| Rule Type | **Default search rule**, **Default category rule** (categories without a specific rule), **Search rule** (specific search conditions), **Search suppression rule** (blocks matching queries), or **Category rule** (selected category pages), selected under **Rule type & conditions**. |
 | Start date | The start date of the rule, if scheduled. |
 | End date | The end date of the rule, if scheduled. |
 | Description | A brief description of the rule. |
