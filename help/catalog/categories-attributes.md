@@ -21,7 +21,7 @@ feature_v2:
 
 # Category attributes
 
-Category attributes provide additional fields that you can use to describe the categories in your catalog.
+Category attributes are additional fields used to describe categories in your catalog. For example, you can add fields for a category subtitle or summary. The store view configuration defines which attributes are available when you configure a category.
 
 You can define a category attribute as one of the following types:
 

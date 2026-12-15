@@ -215,8 +215,8 @@ Also define any associated keywords and attributes, such as:
 
 ## Step 8: Assign custom attribute values
 
-Category attributes add fields that you can use to store information that is specific to a category.
-For more information about creating these attributes, see [Category attributes](categories-attributes.md).
+Category attributes are fields that describe categories in your catalog. For example, a category might have a subtitle or summary. The attributes available when you configure a category are determined by the store view configuration.
+For more information about creating and managing these attributes, see [Category attributes](categories-attributes.md).
 
 1. Expand ![Expansion selector](../assets/icon-display-expand.png) the **[!UICONTROL Custom Attributes]** section.
 
