@@ -207,7 +207,7 @@ Submit an Adobe Commerce Support ticket if any of the following apply:
 * None of the transfer types above match your situation.
 * You cannot access the current owner’s email address and your IT team cannot set up email forwarding.
 
-In your [support request](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case), include your contract details (if applicable), explain why the standard transfer types do not apply, and provide the current and new owners' MAGEIDs, Adobe IDs, and associated email addresses.
+In your [support request](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) explain why your transfer falls outside the standard transfer types. Include any contract details you have, along with the MAGEID, Adobe ID, and associated email address for both the current and new owners, if known.
 
 ## Final steps
 
