@@ -203,7 +203,7 @@ After the new owner verifies the email address, continue to [Final steps](#final
 ## **Need help with your account transfer?**
 
 Submit an Adobe Commerce Support ticket if any of the following apply:
-* You have a new contract or your company underwent a reorganization, merger, or acquisition.
+* Your license transfer involves a new contract or a change to your organization, such as a restructuring, reorganization, merger, or acquisition. For guidance, see [License transfer due to restructuring](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-25234).
 * None of the transfer types above match your situation.
 * You cannot access the current owner’s email address and your IT team cannot set up email forwarding.
 
