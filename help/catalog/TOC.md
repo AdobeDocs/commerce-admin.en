@@ -27,6 +27,7 @@ feature: Catalog Management
     + [Manage search terms](search-terms.md)
 + Categories {#categories}
   + [Category overview](categories.md)
+  + [Category attributes](categories-attributes.md)
   + [Root category and hierarchy](category-root.md)
   + [Hidden categories](category-hidden.md)
   + Create and update categories {#create}

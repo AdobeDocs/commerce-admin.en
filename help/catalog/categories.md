@@ -51,6 +51,8 @@ Before you add products to your catalog, you should establish the basic category
 >
 >Restricted administrators do not have access to root categories and cannot create subcategories, unless they have access to all Websites.
 
+Category attributes provide additional fields that you can use to describe categories in your catalog. The attributes available when you configure a category are created and managed as part of the store view configuration. To learn more, see [Category attributes](categories-attributes.md).
+
 ## Troubleshooting resources
 
 For help with troubleshooting category issues, see the following Commerce Support Knowledge Base articles:
