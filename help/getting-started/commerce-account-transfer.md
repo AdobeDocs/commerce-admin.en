@@ -36,7 +36,7 @@ As business responsibilities change, you might need to transfer your Adobe Comme
 
 >[!NOTE]
 >
->Use the steps below only for standard license transfers from one user to another within the same organization.This process applies only
+>Use the steps below only for standard license transfers from one user to another within the same organization.
 >
 >If your transfer involves a new contract or an organizational change such as a restructuring, merger, or acquistion, see [License transfer due to restructuring](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-25234) or [submit a support request](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case). Include your contract details so that Adobe Commerce Support can evaluate your account structure.
 
