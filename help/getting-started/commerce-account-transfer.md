@@ -200,7 +200,7 @@ After the new owner successfully configures their Adobe ID with the original ema
 
 After the new owner verifies the email address, continue to [Final steps](#final-steps) so that Adobe Commerce Support can update account records such as the [[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/) profile.
 
-## **Need help with your account transfer?**
+## Need help with your account transfer?
 
 Submit an Adobe Commerce Support ticket if any of the following apply:
 * Your license transfer involves a new contract or a change to your organization, such as a restructuring, reorganization, merger, or acquisition. For guidance, see [License transfer due to restructuring](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-25234).
