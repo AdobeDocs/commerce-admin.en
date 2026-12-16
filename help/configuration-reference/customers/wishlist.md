@@ -22,6 +22,7 @@ feature: Configuration, Customers, Storefront
 |--- |--- |--- |
 |[!UICONTROL Enabled]|Store View|Activates the wish list module for your store. Options: `Yes` / `No`|
 |[!UICONTROL Show in Sidebar]|Store View|Specifies visibility of the wish lists in the sidebar. <br/>Options: `Yes` / `No`|
+|[!UICONTROL Allow Out-of-Stock Products in Wish Lists]|Website|![Adobe Commerce](../../assets/adobe-logo.svg) (Adobe Commerce as a Cloud Service only) Determines whether shoppers can add out-of-stock products to wish lists. This setting affects wish list behavior only. It does not change catalog visibility or product salability. Options: `Yes` / `No`|
 |[!UICONTROL Enable Multiple Wish Lists]|Store View|![Adobe Commerce](../../assets/adobe-logo.svg) (Adobe Commerce only) When set to `Yes`, allows customers to create and maintain multiple wish lists. Options: `Yes` / `No`|
 |[!UICONTROL Number of Multiple Wish Lists]|Store View|![Adobe Commerce](../../assets/adobe-logo.svg) (Adobe Commerce only) If multiple wish lists are enabled, determines the maximum number of wish lists customers can have associated with their account.|
 
