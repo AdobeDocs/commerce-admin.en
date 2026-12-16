@@ -36,7 +36,9 @@ As business responsibilities change, you might need to transfer your Adobe Comme
 
 >[!NOTE]
 >
->This process applies only to standard user-to-user transfers within an existing organization. If you have signed a new contract or your company has undergone a reorganization, merger, or acquisition, do not follow the steps below - [submit a support request](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) with your contract details so Adobe Commerce Support can evaluate your account structure.
+>Use the steps below only for standard license transfers from one user to another within the same organization.This process applies only
+>
+>If your transfer involves a new contract or an organizational change such as a restructuring, merger, or acquistion, see [License transfer due to restructuring](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-25234) or [submit a support request](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case). Include your contract details so that Adobe Commerce Support can evaluate your account structure.
 
 The following information describes the process for transferring an Adobe Commerce account (MAGEID). It does not include changes to Adobe Commerce on cloud infrastructure project ownership or [!DNL New Relic] ownership. For more information about cloud project access, see [Manage user access](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/user-access) in the _Commerce on Cloud Infrastructure Guide_.
 
