@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-last-update: 2026-11-20
+last-update: 2026-12-15
 ---
 
 # Create and manage rules
