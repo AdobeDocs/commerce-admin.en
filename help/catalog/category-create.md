@@ -3,6 +3,37 @@ title: Create categories
 description: You can create as many additional subcategories as needed, according to the maximum menu depth that is set in the configuration.
 exl-id: 8ba5fc1a-3bf2-4a29-bbc3-709fc0ad7497
 feature: Catalog Management, Categories
+TQID: https://experienceleague.adobe.com/BZwvDT-VCy2JS9RpQT-IdG9s22genACydrfHcyWmCls
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+feature_v2:
+  - id: c18ed297-2187-4aec-affb-9d9654eca6fc
+    internal-label: Catalog management
+  - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
+    internal-label: Configuration
+subfeature_v2:
+  - id: e91a50b1-0b31-436e-9033-00e4776e94cb
+    internal-label: Categories
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+topic_v2:
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 ---
 # Create categories
 
@@ -18,7 +49,7 @@ Use these best practices when you plan and create categories.
 
 ### Category structure
 
-The structure of the categories in the main menu can impact customer experience and performance. As a best practice, you should identify one over-arching top-level category, and avoid having other categories with the same name. For example, rather than having multiple categories for "Kids" organized under different departments, such as `Clothing/Kids`, `Shoes/Kids`, `Accessories/Kids`. It can be more efficient to make the top-level parent category `Kids`, and then create subcategories as needed below. Be consistent with the category structure, and use the same approach for all product types in your catalog.
+The structure of the categories in the main menu can impact customer experience and performance. As a best practice, identify one over-arching top-level category, and avoid having other categories with the same name. For example, rather than having multiple categories for "Kids" organized under different departments, such as `Clothing/Kids`, `Shoes/Kids`, `Accessories/Kids`. It can be more efficient to make the top-level parent category `Kids`, and then create subcategories as needed below. Be consistent with the category structure, and use the same approach for all product types in your catalog.
 
 ### Business rules and automation
 
@@ -28,7 +59,7 @@ Consider the category structure and available attribute values when using busine
 - `[Category Path: Men/Shirts/Polos]`
 - `[Child Category: Polos]`
 
-It is important to clearly define categorical relationships, such as:
+It is important to define categorical relationships clearly, such as:
 
 - parent category
 - sub category
@@ -46,7 +77,7 @@ Also define any associated keywords and attributes, such as:
 
 1. On the _Admin_ sidebar, go to **[!UICONTROL Catalog]** > **[!UICONTROL Categories]**.
 
-1. Set **[!UICONTROL Store View]** to determine where the new category is to be available.
+1. To determine where the new category is to be available, set **[!UICONTROL Store View]**.
 
 1. In the category tree, select the parent category of the new category.
 
@@ -112,7 +143,7 @@ Also define any associated keywords and attributes, such as:
 
 1. For the **[!UICONTROL Available Product Listing Sort By]** options, select one or more of the available values to be available for customers to sort the list. This setting does not apply to the [!DNL Live Search] [Product Listing Page Widget](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling).
 
-   By default, all available values are included. Deselect the **[!UICONTROL Use All]** checkbox to change the selections. For example, the values might include:
+   By default, all available values are included. To change the selections, deselect the **[!UICONTROL Use All]** checkbox. For example, the values might include:
 
    - `Position`
    - `Product Name`
@@ -182,7 +213,26 @@ Also define any associated keywords and attributes, such as:
 
    ![Category permissions](./assets/category-create-permissions.png){width="600" zoomable="yes"}
 
-## Step 8: Complete the design settings
+## Step 8: Assign custom attribute values
+
+>[!NOTE]
+>
+>This feature is available for **Adobe Commerce on cloud or on-premises** integrated with Adobe Commerce Optimizer through the [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview).
+
+Category attributes are fields that describe categories in your catalog. For example, a category might have a subtitle or summary. The attributes available when you configure a category are determined by the store view configuration.
+For more information about creating and managing these attributes, see [Category attributes](categories-attributes.md).
+
+1. Expand ![Expansion selector](../assets/icon-display-expand.png) the **[!UICONTROL Custom Attributes]** section.
+
+1. Enter or select a value for each attribute:
+
+   - Enter text in a [!UICONTROL Text Field] or [!UICONTROL Text Area].
+   - Select `Yes` or `No` for a [!UICONTROL Yes/No] attribute.
+   - Enter or select a date for a [!UICONTROL Date] attribute.
+
+1. Click **[!UICONTROL Save]**.
+
+## Step 9: Complete the design settings
 
 1. Expand ![Expansion selector](../assets/icon-display-expand.png) the **[!UICONTROL Design]** section.
 

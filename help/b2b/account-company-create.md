@@ -4,6 +4,47 @@ description: Learn about company account creation in the Adobe Commerce Admin an
 exl-id: 8c06395b-102b-4a41-8eb3-e6a344feac70
 feature: B2B, Companies, Configuration, Storefront
 role: Admin, User
+TQID: 'https://experienceleague.adobe.com/XJPHU9LGy6OSzy6D67S-2qF8Td4d6Wl3Y49LS1roCkw'
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+feature_v2:
+  - id: ba9e5be9-7de1-4f71-a5d2-baead0e425ee
+    internal-label: Security
+  - id: bd989d82-1e15-4534-88db-f1f51dd77ffa
+    internal-label: Accounts
+  - id: c1256247-af4b-46d8-9dca-0c654ecfa157
+    internal-label: Order Management System
+  - id: d1e21356-0064-4f48-9089-16e3f0dbd2a6
+    internal-label: Storefront
+  - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
+    internal-label: Configuration
+  - id: f42e0a1a-0d79-488d-a83f-f2c30672b137
+    internal-label: Reporting
+  - id: e9004f3c-09ae-5d24-acd2-fa0987fdb66e
+    internal-label: Companies
+subfeature_v2:
+  - id: f56d26ed-050b-4fb7-b29b-8e6e994e80a2
+    internal-label: B2B
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+topic_v2:
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
+  - id: c1579802-ddd4-4214-8a91-97b2066abe11
+    internal-label: Troubleshooting
+  - id: d095671a-1355-40aa-8b5f-06c33c68080b
+    internal-label: Security
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 ---
 # Create a company account
 
@@ -51,6 +92,8 @@ The system assigns the [company administrator](account-company-admin.md) role to
 >[!IMPORTANT]
 >
 >To support this method (allowing customers to register their company from the storefront), make sure that the [B2B Features](enable-basic-features.md) are enabled.
+
+For storefronts that use the `createCompany` GraphQL mutation, company address book settings can be submitted during registration when **[!UICONTROL Allow Company Configuration on Storefront Registration]** is enabled in [Company Configuration](../configuration-reference/customers/company-configuration.md#general). This setting is disabled by default and does not itself enable the address book for a company.
 
 1. In the upper-right corner of the storefront header, the customer clicks **[!UICONTROL Create an Account]** and chooses **[!UICONTROL Create New Company Account]**.
 
@@ -209,6 +252,10 @@ The process of creating a company from the Admin is essentially the same as from
 
    * If you want to allow company employees to create and use purchase orders from their account, set **[!UICONTROL Enable Purchase Orders]** to `Yes`.
 
+   * To enable a shared company address book, set **[!UICONTROL Enable Company Address Book]** to `Yes`. This setting is `No` by default.
+
+   * To allow a temporary shipping address at checkout when the company address book is enabled, set **[!UICONTROL Allow Custom Shipping Address]** to `Yes`. This setting is `No` by default.
+
    * To change the **[!UICONTROL Applicable Payment Methods]** that are available to the company, clear the **[!UICONTROL Use config settings]** checkbox and choose one of the following:
 
       | Option                        | Description                                                                                                                                                                                                                             |
@@ -259,6 +306,8 @@ After activation, company administrators should:
 * **[Manage Company Users](account-company-users.md)**—Add employees and assign roles
 * **[Set Up Purchase Orders](purchase-order-flow.md)**—Configure approval workflows if needed
 * **[Review Credit Settings](credit-company.md)**—Understand and manage company credit (if enabled)
+
+When the company address book is enabled for a supported storefront, company users can use company addresses at checkout instead of their personal address book. Billing requires an existing company address. Shipping requires a company address unless custom shipping addresses are allowed; pickup locations are exempt. Company roles can be granted separate permissions to add, edit, delete, and set default company addresses. A company can have separate default billing and shipping addresses.
 
 ## Common issues and troubleshooting
 
@@ -417,6 +466,8 @@ You can configure advanced settings for individual companies. If you create a co
 | [!UICONTROL Customer Group]              | (Admin Only) Shows the [customer group](../customers/customer-groups.md) or [shared catalog](catalog-shared.md) assigned to the company.                                                                     |
 | [!UICONTROL Allow Quotes]                | (Admin Only) Determines if company members can prepare and submit negotiable quotes on behalf of the company.                                                                                                            |
 | [!UICONTROL Enable Purchase Orders]      | (Admin Only) Determines if company members can submit orders as [purchase orders](account-dashboard-my-purchase-orders.md) on behalf of the company.                                                                     |
+| [!UICONTROL Enable Company Address Book] | (Admin Only) Enables company addresses for the company in supported storefront flows. Options: `Yes` / `No` (default). |
+| [!UICONTROL Allow Custom Shipping Address] | (Admin Only) Allows temporary shipping addresses at checkout when the company address book is enabled. Billing still requires an existing company address. Options: `Yes` / `No` (default). |
 | Applicable Payment Methods               | (Admin Only) Indicates the payment methods that are available for company purchases. Options: `B2B Payment Methods` / `All Enabled Payment Methods` / `Selected Payment Methods`                                         |
 | [!UICONTROL Payment Methods]             | (Admin Only) Becomes active if you activate specific payment methods. To make multiple payment methods available for the company account, hold down the Ctrl key (PC) or the Command key (Mac) and select each option.  |
 | [!UICONTROL Applicable Shipping Methods] | (Admin Only) Indicates the shipping methods that are available for company purchases. Options: `B2B Shipping Methods` / `All Enabled Shipping Methods` / `Selected Shipping Methods`                                     |

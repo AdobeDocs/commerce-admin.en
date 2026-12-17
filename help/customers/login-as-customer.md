@@ -3,6 +3,37 @@ title: Provide shopper assistance
 description: When you use the Login as a Customer feature, you can see what the customers see and make updates on their behalf.
 exl-id: 6842ae7a-6440-45f1-af18-e6427088d29d
 feature: Customers, Customer Service
+TQID: 'https://experienceleague.adobe.com/-bORZ%2D%2D%2Du2UGZ-JcOT7E8u2i58a1c-Iq57-moezBJ78'
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+feature_v2:
+  - id: bd989d82-1e15-4534-88db-f1f51dd77ffa
+    internal-label: Accounts
+  - id: c1256247-af4b-46d8-9dca-0c654ecfa157
+    internal-label: Order Management System
+  - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
+    internal-label: Configuration
+  - id: 22bad240-8308-569b-a9d5-578f1ff890ca
+    internal-label: Customers
+  - id: da76473c-f99b-5ad0-9b14-896aed473f8a
+    internal-label: Services
+subfeature_v2:
+  - id: deedbb4d-f1b7-58ea-a34a-de1f481f9d4c
+    internal-label: Customer Service
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+topic_v2:
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 ---
 # Provide shopper assistance
 
@@ -46,7 +77,7 @@ Enabling _Login as Customer_ requires that you enable the feature in your Commer
 
 ### Enable the feature
 
-1. On the Admin sidebar, go to  **[!UICONTROL Stores]** > _[!UICONTROL Settings]_ > **[!UICONTROL Configuration]**.
+1. On the Admin sidebar, go to  **[!UICONTROL Stores]**  > **[!UICONTROL Configuration]**.
 
 1. In the left panel, expand **[!UICONTROL Customers]** and choose  **[!UICONTROL Login as Customer]**.
 
@@ -66,7 +97,7 @@ Enabling _Login as Customer_ requires that you enable the feature in your Commer
 
 ### Enable access for Admin users
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL System]** > _Permissions_ > **[!UICONTROL User Roles]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL System]** > **[!UICONTROL User Roles]**.
 
 1. Click the role in the list.
 
@@ -117,7 +148,7 @@ The customer must have the `login_as_customer_assistance_allowed` extension attr
 
 ![Customer consent extension attribute configuration on the Edit Customer page](assets/customer-consent-attribute.png){width="600" zoomable="yes"}
 
-To set this permission with GraphQL for an existing customer account, set the `allow_remote_shopping_assistance` input to `true` using the [`updateCustomerV2`](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/update-v2/) or [`createCustomerV2`](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/create-v2/) mutations.
+To set this permission with GraphQL for an existing customer account, set the `allow_remote_shopping_assistance` input to `true` using the [`updateCustomerV2`](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/update-v2) or [`createCustomerV2`](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/create-v2) mutations.
 
 >[!ENDTABS]
 
@@ -153,13 +184,13 @@ To set this permission with GraphQL for an existing customer account, set the `a
 
 1. Navigate to **[!UICONTROL Customers]** and select a customer to open the edit page.
 
-1. On the Edit Customer page, click **[!UICONTROL Get Customer Login OTC]**.
+1. On the Edit Customer page, click **[!UICONTROL Generate Login Code]**.
 
-   ![Get Customer Login OTC button on the Edit Customer page](assets/get-customer-login-otc-button.png){width="600" zoomable="yes"}
+   ![Get Customer Login OTC button on the Edit Customer page](assets/get-customer-login-otc-button-new.png){width="600" zoomable="yes"}
 
 1. Enter a **[!UICONTROL Reason]** (required) and click **[!UICONTROL Request]**.
 
-   ![OTC request modal with Reason field](assets/otc-reason-modal.png){width="600" zoomable="yes"}
+   ![OTC request modal with Reason field](assets/otc-reason-modal-new.png){width="600" zoomable="yes"}
 
    >[!NOTE]
    >
@@ -167,11 +198,11 @@ To set this permission with GraphQL for an existing customer account, set the `a
 
 1. The generated OTC is displayed in the modal. Use this code with the `generateCustomerToken` or `exchangeOtpForCustomerToken` GraphQL mutation for customer authorization.
 
-   ![Generated OTC displayed in the modal](assets/otc-generated-code.png){width="300" zoomable="yes"}
+   ![Generated OTC displayed in the modal](assets/otc-generated-code-new.png){width="300" zoomable="yes"}
 
 >[!IMPORTANT]
 >
->The generated One-Time Code OTC is valid for 30 seconds by default and is invalidated after a single use. The TTL can be configured by submitting a [support ticket](https://experienceleague.adobe.com/home?support-tab=home#support).
+>The generated One-Time Code OTC is valid for 60 seconds by default and is invalidated after a single use. The TTL can be configured by submitting a [support ticket](https://experienceleague.adobe.com/home?support-tab=home#support).
 
 After the One-Time Code is generated, you can use it by navigating to your storefront and logging in using the following credentials:
 
@@ -188,7 +219,7 @@ After the One-Time Code is generated, you can use it by navigating to your store
 
 _Login as Customer_ allows you to see the site just as the customer does, and allows you to troubleshoot and take other actions for the customer. If you have an assigned user role with the required permissions:
 
-1. You can click **[!UICONTROL Login as Customer]** on the pages listed in the previous section.
+1. You can click **[!UICONTROL Login as Customer]** or **[!UICONTROL Generate Login Code]** on the pages listed in the previous section.
 1. The Login as Customer actions are available in the Actions Report.
 
 >[!WARNING]

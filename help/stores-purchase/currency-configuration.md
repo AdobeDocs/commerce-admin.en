@@ -3,6 +3,30 @@ title: Currency configuration
 description: Learn about setting the scope of the base currency and how to specify the currencies that you accept and the currency you want to use for price display.
 exl-id: ba78095f-36eb-4e38-a6e8-72d85e0cf980
 feature: Currency, Configuration, Data Import/Export
+TQID: 'https://experienceleague.adobe.com/-8zl9x0ORJssQFyubtdVbht9iOjWIi5zCv4LuN0ORhE'
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+feature_v2:
+  - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
+    internal-label: Configuration
+  - id: 3033d2ab-c1d2-5b52-b865-72d9e5ad2c37
+    internal-label: Currency
+  - id: 601e4abe-d9bf-58de-a779-32ed6794dcbe
+    internal-label: Data Import/Export
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+topic_v2:
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 ---
 # Currency configuration
 
@@ -10,11 +34,11 @@ Before setting up individual currency rates, you must first set the scope of the
 
 You also specify the currencies that you accept and which currency you want to use for the display of [prices](../catalog/catalog-price-scope.md) in your store. In the following diagram, the scope of the base currency is set at the website level, so each website can have a different base currency.
 
-![Currency scope diagram](./assets/scope-currency-config.svg){width="600" zoomable="yes"}
+![Currency scope diagram](./assets/scope-currency-config.png){width="600" zoomable="yes"}
 
 ## Step 1: Choose the accepted currencies
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Stores]** > _[!UICONTROL Settings]_ > **[!UICONTROL Configuration]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Stores]**  > **[!UICONTROL Configuration]**.
 
 1. In the upper-left corner, set **[!UICONTROL Scope]** to the store view where the configuration applies.
 
@@ -136,7 +160,7 @@ Managing Currency Symbols gives you the ability to customize the symbol associat
 
 ![Currency symbols](./assets/stores-currency-symbols.png){width="600" zoomable="yes"}
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Stores]** > _[!UICONTROL Currency]_ > **[!UICONTROL Currency Symbols]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Stores]** > **[!UICONTROL Currency Symbols]**.
 
    Each currency that is enabled for your store appears in the _[!UICONTROL Currency]_ list.
 

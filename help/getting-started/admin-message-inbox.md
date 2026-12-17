@@ -2,8 +2,34 @@
 title: Admin message inbox
 description: Learn about the Admin message inbox, which provides important and useful messages from Adobe and from the [!DNL Commerce] system.
 exl-id: c53bb0e4-9f18-4d40-8cc4-8c3b485f8d68
+TQID: https://experienceleague.adobe.com/3RgVAR8efVGsjazQsH8-3Ohfw1h8SDuqLyCDzMYAAng
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+feature_v2:
+  - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
+    internal-label: Configuration
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+topic_v2:
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 ---
 # Admin message inbox
+
+>[!NOTE]
+>
+>For Adobe Commerce as a Cloud Service notifications, requests, and product announcements in the Adobe Unified Experience top navigation, see [View notifications](admin-unified-experience.md#view-notifications). This topic describes the Commerce Admin message inbox, not the notifications panel in the Adobe Unified Experience interface.
 
 Your store receives messages from Adobe regularly. The messages are rated by importance and might refer to system updates, patches, new releases, scheduled maintenance, or upcoming events. The bell icon in the header indicates the number of unread messages in your inbox.
 

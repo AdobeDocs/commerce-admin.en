@@ -2,78 +2,18 @@
 
 ## What's new
 
-This section contains the changes made in the last 60 days. We exclude all minor updates, such as copy editing, from this list.
+This section contains the changes made in the last 60 days. Minor updates, such as copy editing, are excluded from this list.
 
-### May 12, 2026
-
-<table style="table-layout:auto;">
-  <thead>
-    <tr>
-      <th>Description</th>
-      <th>Type</th>
-      <th>Source</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><p>Updated <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/delivery/shipping-carriers/usps">USPS</a> and related shipping carrier pages to reflect that the USPS Web Tools API was retired on January 25, 2026, and that USPS REST APIs are now the only supported integration method.</p>
-</td>
-      <td>
-        Major update, feedback
-      </td>
-      <td><a href="https://github.com/AdobeDocs/commerce-admin.en/commit/13155decdb96b62757e1044bb99dcddb1e1f8036">commit</a></td>
-    </tr>
-    <tr>
-      <td><p>Published the <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/release-notes#b2b-v153">Adobe Commerce B2B v1.5.3 release notes</a> covering new B2B company customer import and export, fixes across negotiable quotes, purchase orders, requisition lists, shared catalogs, company management, cart and checkout, framework, and GraphQL, plus the requisition list export path change to <code class="language-plaintext highlighter-rouge">var/export/requisition_lists/</code>.</p>
-</td>
-      <td>
-        Major update
-      </td>
-      <td><a href="https://github.com/AdobeDocs/commerce-admin.en/commit/d87900bf27745154d5a643dc828d5c1abc0130df">commit</a></td>
-    </tr>
-  </tbody>
-</table>
-
-### April 1, 2026
-
-<table style="table-layout:auto;">
-  <thead>
-    <tr>
-      <th>Description</th>
-      <th>Type</th>
-      <th>Source</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><p>Added the <code class="language-plaintext highlighter-rouge">numeric</code> and <code class="language-plaintext highlighter-rouge">file</code> <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/product-attributes/attributes-input-types">attribute input types</a> and added a <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/config/catalog/product-file-attributes">Product File Attributes</a> page in the configuration reference.</p>
-</td>
-      <td>
-        Major update
-      </td>
-      <td><a href="https://github.com/AdobeDocs/commerce-admin.en/commit/907fc809707f64973e3dffe6f9089ca6bd358989">commit</a></td>
-    </tr>
-  </tbody>
-</table>
-
-### March 25, 2026
-
-<table style="table-layout:auto;">
-  <thead>
-    <tr>
-      <th>Description</th>
-      <th>Type</th>
-      <th>Source</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><p>Added Adobe Commerce as a Cloud Service instructions to <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/customers/customer-accounts/manage/login-as-customer">Provide shopper assistance</a>.</p>
-</td>
-      <td>
-        Major update
-      </td>
-      <td><a href="https://github.com/AdobeDocs/commerce-admin.en/commit/159f4b95fa90908cc021e3b1d5faf594ec077aae">commit</a></td>
-    </tr>
-  </tbody>
-</table>
+| Description | Type | Date/source |
+| --- | --- | --- |
+| Updating the [AI Product Discovery extension](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/release-notes) to version 2.1.4. | Release notes | [December 8, 2026](https://github.com/AdobeDocs/commerce-admin.en/commit/4d733d4aed773593fd823f64581c5a8ae272d38b) |
+| Added [individual expiration dates](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#coupon-expiration-dates) for custom coupon codes in cart price rules for Adobe Commerce as a Cloud Service. | Major update | [December 8, 2026](https://github.com/AdobeDocs/commerce-admin.en/commit/740a9a5ae47f7498b760d4b0975b7a16b39e573e) |
+| Added documentation for search suppression rules in the _Merchandising Services with the Composable Catalog Data Model (CCDM) Commerce Admin Guide_.<br/>- Added [Search suppression rules](https://experienceleague.adobe.com/en/docs/commerce-admin/merchandising-with-ccdm/merchandising/rules/overview) to the merchandising rules overview, including supported query conditions and how suppression interacts with other merchandising capabilities.<br/>- Added steps to create, schedule, edit, enable, and disable a search suppression rule in [Create and manage merchandising rules](https://experienceleague.adobe.com/en/docs/commerce-admin/merchandising-with-ccdm/merchandising/rules/add).<br/>- Added use cases and best practices for search suppression to [Merchandising rules best practices](https://experienceleague.adobe.com/en/docs/commerce-admin/merchandising-with-ccdm/merchandising/rules/best-practice). | Technical | [November 20, 2026](https://github.com/AdobeDocs/commerce-admin.en/commit/91364e6ae9a7b01bba983483f493a53648cf7f45) |
+| Updated [Product reviews](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/merchandising/product-reviews/product-reviews) to add product review configuration information for Adobe Commerce as a Cloud Service. | Major update | [November 20, 2026](https://github.com/AdobeDocs/commerce-admin.en/commit/4f318e6901379b7afec8c1cca8f98a5f90e20e9d) |
+| Added documentation for Merchandising Services with the Composable Catalog Data Model (CCDM) for Adobe Commerce as a Cloud Service:<br/>- Added the [Merchandising Services overview](https://experienceleague.adobe.com/en/docs/commerce-admin/merchandising-with-ccdm/overview) and the [Merchandising Services tasks by role](https://experienceleague.adobe.com/en/docs/commerce-admin/merchandising-with-ccdm/get-started-merchandising-ccdm) reference.<br/>- Added [Catalog views](https://experienceleague.adobe.com/en/docs/commerce-admin/merchandising-with-ccdm/setup/catalog-view) and [Price books](https://experienceleague.adobe.com/en/docs/commerce-admin/merchandising-with-ccdm/setup/pricebooks) topics.<br/>- Added notes to search, recommendations, catalog sync, and connector topics that direct CCDM users to Merchandising Services. | Major update, new topic | [November 11, 2026](https://github.com/AdobeDocs/commerce-admin.en/commit/f31ba4b981fb70f10cb0e1438dbd445550e6253b) |
+| Updated [Catalog Enrichment](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/products/catalog-enrichment) to include release notes, new menu navigation, and installation steps. | Release notes | [November 2, 2026](https://github.com/AdobeDocs/commerce-admin.en/commit/6809e8121b81b0565ce9767e3fcf444ad3342f8f) |
+| Added [Store credit role resources](https://experienceleague.adobe.com/en/docs/commerce-admin/customers/customer-accounts/store-credit/store-credit-using#store-credit-role-resources) to control which Admin users can manage store credit. | Major update | [October 29, 2026](https://github.com/AdobeDocs/commerce-admin.en/commit/72b270ab3fd062fab4268bd4667d61ccab4d8676) |
+| Updated the Admin user guides for the Unified Shell interface:<br/>- Revised navigation instructions and refreshed screenshots throughout the guides, including the [Admin sidebar](https://experienceleague.adobe.com/en/docs/commerce-admin/start/admin/tools/admin-menu) reference with its SaaS-only App Management entry.<br/>- Clarified [content and design capabilities](https://experienceleague.adobe.com/en/docs/commerce-admin/content-design/guide-overview) for Adobe Commerce as a Cloud Service, including product image watermarks and transactional emails. | Major update | [October 27, 2026](https://github.com/AdobeDocs/commerce-admin.en/commit/d6950d5fa02a2b50e3b481afe36f232da35560b5) |
+| Added documentation for [Commerce Admin in Adobe Unified Experience](https://experienceleague.adobe.com/en/docs/commerce-admin/start/admin/admin-unified-experience), the new Commerce Admin interface for Adobe Commerce as a Cloud Service customers. The documentation describes the updated Commerce Admin navigation menu, and how to use the Adobe Unified Experience interface, switch organizations, products, and instances, and use the shared navigation, help, notifications, and account controls. | New topic | [October 26, 2026](https://github.com/AdobeDocs/commerce-admin.en/commit/2e3b71207ddf49a1b80661f4174a8e892a361e61) |
+| Added Adobe Commerce B2B 1.5.4-alpha1 fixed-issue details to the [B2B release notes](https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/release-notes), grouped by component with available GitHub references. | Release notes | [October 13, 2026](https://github.com/AdobeDocs/commerce-admin.en/commit/1e12f5ec4271d0f11872bfca56e73efa843aba82) |
+| Updated [Catalog enrichment](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/products/catalog-enrichment) with guidance on signing in to Catalog enrichment through Adobe IMS, clarified the distinction between the Commerce IMS organization and the organization that holds the Adobe Brand Visibility entitlement, and refreshed screenshots. | Major update | [October 13, 2026](https://github.com/AdobeDocs/commerce-admin.en/commit/071b39214ebbd52a656e2f9278dc6696455cb856) |

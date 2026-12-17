@@ -3,6 +3,32 @@ title: Archive orders
 description: Learn how to configure the order archive to improve performance and streamline Commerce for your organization.
 exl-id: 12025591-bfe2-4f44-9358-a38ea4493b5c
 feature: Orders, Configuration
+TQID: 'https://experienceleague.adobe.com/Zl8qJPnr8JcSSyIHewPH-GFKBkweyAmh7So9u7vHDSk'
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+feature_v2:
+  - id: c1256247-af4b-46d8-9dca-0c654ecfa157
+    internal-label: Order Management System
+  - id: d1e21356-0064-4f48-9089-16e3f0dbd2a6
+    internal-label: Storefront
+  - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
+    internal-label: Configuration
+  - id: 4820f335-ec9f-5611-8fe3-f5b7e3e56967
+    internal-label: Orders
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+topic_v2:
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 ---
 # Archive orders
 
@@ -18,7 +44,7 @@ Archiving orders regularly improves performance and keeps your workspace free of
 
 Your store can be configured to archive orders, invoices, shipments, and credit memos after a set number of days. You can move orders and their associated documents to the archive, or restore them to their previous state. Archived orders are not deleted and remain available from the Admin. Archived data can be exported to a CSV file and opened in a spreadsheet. When enabled, the _Archive_ action appears at the top of the workspace.
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Stores]** > _[!UICONTROL Settings]_ > **[!UICONTROL Configuration]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Stores]**  > **[!UICONTROL Configuration]**.
 
 1. In the left panel, expand the **[!UICONTROL Sales]** section and choose **[!UICONTROL Sales]** underneath.
 
@@ -109,7 +135,7 @@ Your store can be configured to archive orders, invoices, shipments, and credit 
 
 ## Manually archive orders
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > _[!UICONTROL Operations]_ > **[!UICONTROL Orders]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > **[!UICONTROL Orders]**.
 
 1. To select the order on the grid, select the checkbox in the first column.
 
@@ -127,7 +153,7 @@ Your store can be configured to archive orders, invoices, shipments, and credit 
 
     - In the button bar above the _[!UICONTROL Orders]_ grid, click **[!UICONTROL Go to Archive]**.
 
-    - On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > _[!UICONTROL Archive]_ > **[!UICONTROL Orders]**.
+    - On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > **[!UICONTROL Orders]**.
 
    >[!NOTE]
    >
@@ -143,7 +169,7 @@ Your store can be configured to archive orders, invoices, shipments, and credit 
 >
 >An order that is restored from an archived order is archived again according to the number of days configured in the [!UICONTROL Archive Orders Purchased] setting (see [Configure the order archive](#configure-the-order-archive)). The number of days is calculated against the [!UICONTROL Updated At] date for the order, which is changed when the order is moved from the archive.
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > _[!UICONTROL Operations]_ > **[!UICONTROL Orders]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > **[!UICONTROL Orders]**.
 
 1. In the button bar, click **[!UICONTROL Go to Archive]**.
 
@@ -157,6 +183,6 @@ Your store can be configured to archive orders, invoices, shipments, and credit 
 
 ## Export archived order
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > _[!UICONTROL Operations]_ > **[!UICONTROL Orders]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > **[!UICONTROL Orders]**.
 
 1. In the action menu, click **[!UICONTROL Export]** and select the desired format.

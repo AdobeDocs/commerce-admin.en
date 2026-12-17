@@ -3,6 +3,30 @@ title: Customer segments in price rules
 description: Learn about associating customer segments with a cart price rule so that you can define targeted promotions for your store.
 exl-id: eaa04e7a-c0f9-4f09-8e65-75965ccbdc69
 feature: Customers, Configuration, Price Rules
+TQID: 'https://experienceleague.adobe.com/MSMNikJwG2lQuLlQxnK82zjCOeF-u8JEjmabKFJgpZU'
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+feature_v2:
+  - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
+    internal-label: Configuration
+  - id: 22bad240-8308-569b-a9d5-578f1ff890ca
+    internal-label: Customers
+  - id: a507b1ed-4937-53da-97ae-57d36bd5b9e0
+    internal-label: Price Rules
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+topic_v2:
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 ---
 # Customer segments in price rules
 
@@ -14,7 +38,7 @@ A customer segment can be used for targeted promotions by associating it with a 
 
 _**To associate a segment with a cart price rule:**_
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Marketing]** > _Promotions_ > **[!UICONTROL Cart Price Rules]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Marketing]** > **[!UICONTROL Cart Price Rules]**.
 
 1. Open a new or existing rule:
 

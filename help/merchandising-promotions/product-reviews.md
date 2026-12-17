@@ -3,7 +3,36 @@ title: Product reviews
 description: Learn how product reviews can enhance your store and bring more credibility to your products.
 exl-id: 82f96b24-626f-4b2d-be42-3d655d08dfda
 feature: Merchandising, Products
-badgePaas: label="PaaS only" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Applies to Adobe Commerce on Cloud projects (Adobe-managed PaaS infrastructure) and on-premises projects only."
+TQID: 'https://experienceleague.adobe.com/GVmMoMMhnS4nHjCoa-6ylW8ah5-itrJKXiK9GKrdHd8'
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+feature_v2:
+  - id: d1e21356-0064-4f48-9089-16e3f0dbd2a6
+    internal-label: Storefront
+  - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
+    internal-label: Configuration
+  - id: 58c984c2-e237-5c50-9718-500e40d1e82c
+    internal-label: Merchandising
+  - id: 4067ab89-2e97-5de1-8d98-de8318461a8d
+    internal-label: Products
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+topic_v2:
+  - id: b5520579-b31f-4df7-9281-f0d9f91e2edc
+    internal-label: Customer engagement
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 ---
 # Product reviews
 
@@ -15,9 +44,15 @@ Commerce includes a native product reviews capability that you can manage from t
 >
 >Adobe Commerce and Magento Open Source releases 2.4.0 through 2.4.3 included the Yotpo vendor-developed extension. Starting with the 2.4.4 release, this extension is no longer bundled with the core release and must be installed and updated from the Commerce Marketplace. The Marketplace also provides access to current documentation provided by the extension developer.
 ><br><br>
->If you have the bundled extension enabled and configured, you must update your composer.json file as part of the 2.4.4 upgrade process and to manage extension updates going forward. See [Upgrade modules](https://experienceleague.adobe.com/docs/commerce-operations/upgrade-guide/modules/upgrade.html) in the _Upgrade Guide_ for more information.
+>If you have the bundled extension enabled and configured, you must update your composer.json file as part of the 2.4.4 upgrade process and to manage extension updates going forward. See [Upgrade modules](https://experienceleague.adobe.com/en/docs/commerce-operations/upgrade-guide/modules/upgrade) in the _Upgrade Guide_ for more information.
 
 ## Product reviews on the storefront
+
+[!BADGE PaaS only]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Applies to Adobe Commerce on Cloud projects (Adobe-managed PaaS infrastructure) and on-premises projects only."}
+
+>[!NOTE]
+>
+>This section describes product reviews for the Luma storefront in Adobe Commerce on cloud infrastructure and Adobe Commerce on-premises. Adobe Commerce as a Cloud Service does not include the Luma storefront, so enabling product reviews in the Admin does not add review features to your storefront. Instead, you need to use the [`reviews`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/reviews) GraphQL query to retrieve reviews and the [`createProductReview`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/mutations/create-review) mutation to create reviews.
 
 When the native Product Reviews function is enabled, customers can write reviews for any product in your catalog. Reviews can be written from the product page by clicking:
 
@@ -49,11 +84,11 @@ The _[!UICONTROL My Product Reviews]_ section of the customer account dashboard 
 
 ## Enable product review features
 
-The Commerce Product Reviews function is enabled by default.
+The Commerce Product Reviews function is enabled by default in Adobe Commerce on cloud infrastructure and Adobe Commerce on-premises. It is disabled by default in Adobe Commerce as a Cloud Service.
 
 >[!NOTE]
 >
->To set these fields to `No` and disable Commerce Product Reviews, you must clear the **Use system value** checkboxes.
+>To change these fields from their default values, you must first clear the **[!UICONTROL Use system value]** checkboxes.
 
 1. On the _Admin_ sidebar, go to **[!UICONTROL Stores]** > _[!UICONTROL Settings]_ > **[!UICONTROL Configuration]**.
 
@@ -65,11 +100,11 @@ The Commerce Product Reviews function is enabled by default.
 
 1. Set **[!UICONTROL Enabled]** to `Yes`.
 
-   This is the default setting that enables product reviews.
+   This setting enables product reviews.
 
 1. Set **[!UICONTROL Allow Guests to Write Reviews]** to `Yes`.
 
-   This is the default setting that determines if customers must open an account with your store to be able to write product reviews.
+   This setting determines if customers must open an account with your store to be able to write product reviews.
 
 1. When complete, click **[!UICONTROL Save Config]**.
 
