@@ -3,6 +3,37 @@ title: Gift card accounts
 description: Learn about gift card accounts and how to configure the default settings for code pool management.
 exl-id: f8caff04-38fd-4195-ab11-77dae900976d
 feature: Products, Gift, Configuration
+TQID: 'https://experienceleague.adobe.com/Yc9uWjM1Je77Cw1BO5PJVjg05icRtI4Ehhytr5mTCBI'
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+feature_v2:
+  - id: bd989d82-1e15-4534-88db-f1f51dd77ffa
+    internal-label: Accounts
+  - id: c1256247-af4b-46d8-9dca-0c654ecfa157
+    internal-label: Order Management System
+  - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
+    internal-label: Configuration
+  - id: 4067ab89-2e97-5de1-8d98-de8318461a8d
+    internal-label: Products
+  - id: 4fc0a729-4349-5307-bd06-1b4bfbaf5d0c
+    internal-label: Gift
+subfeature_v2:
+  - id: d9ced453-36f4-4eb5-b2f3-1d593e32476b
+    internal-label: Account management
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+topic_v2:
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 ---
 # Gift card accounts
 
@@ -16,7 +47,7 @@ The gift card configuration establishes the default settings for all gift cards 
 
 ### Step 1: Configure email notifications
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Stores]** > _[!UICONTROL Settings]_ > **[!UICONTROL Configuration]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Stores]**  > **[!UICONTROL Configuration]**.
 
 1. In the left panel, expand **[!UICONTROL Sales]** and choose **[!UICONTROL Gift Cards]**.
 
@@ -87,7 +118,7 @@ See [Store Email Addresses](../configuration-reference/general/store-email-addre
 
 1. To find the number of the gift card account for a current order, do the following:
 
-    - On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > _[!UICONTROL Operations]_  > **[!UICONTROL Orders]**.
+    - On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > **[!UICONTROL Orders]**.
 
     - Find the order in the list and click **[!UICONTROL View]** in the _[!UICONTROL Action]_ column.
 
@@ -95,7 +126,7 @@ See [Store Email Addresses](../configuration-reference/general/store-email-addre
 
     The number is in the _[!UICONTROL Product]_ column, under **[!UICONTROL Gift Card Accounts]**.
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_ > **[!UICONTROL Gift Card Accounts]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Marketing]** > **[!UICONTROL Gift Card Accounts]**.
 
 1. Find the gift card account in the grid and open it in edit mode.
 
@@ -105,7 +136,7 @@ See [Store Email Addresses](../configuration-reference/general/store-email-addre
 
 ## Create a gift card account
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_ > **[!UICONTROL Gift Card Accounts]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Marketing]** > **[!UICONTROL Gift Card Accounts]**.
 
 1. At the upper-right corner, click **[!UICONTROL Add Gift Card Account]**.
 
@@ -141,7 +172,7 @@ See [Store Email Addresses](../configuration-reference/general/store-email-addre
 
 ## View gift card account history
 
-1. Go to **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_ > **[!UICONTROL Gift Card Accounts]**.
+1. Go to **[!UICONTROL Marketing]** > **[!UICONTROL Gift Card Accounts]**.
 
 1. Open the gift card in edit mode.
 
@@ -162,7 +193,7 @@ See [Store Email Addresses](../configuration-reference/general/store-email-addre
 
 ## Delete a gift card account
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_ > **[!UICONTROL Gift Card Accounts]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Marketing]** > **[!UICONTROL Gift Card Accounts]**.
 
 1. Select the gift card account to be deleted and open it in edit mode.
 

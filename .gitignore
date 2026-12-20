@@ -9,3 +9,7 @@ Gemfile.lock
 .cursor
 .claude
 .env
+.scout
+.vscode
+AGENTS.md
+*.log

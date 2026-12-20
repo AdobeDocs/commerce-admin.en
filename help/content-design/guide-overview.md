@@ -4,11 +4,25 @@ description: Comprehensive information about Content and Design features for Ado
 seo-title: Adobe Commerce Content and Design Guide
 seo-description: Describes how to use the Content and Design features for Adobe Commerce and Magento Open Source.
 exl-id: ad3cd024-1703-409f-9820-a0b90e7d460f
-badgePaas: label="PaaS only" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Applies to Adobe Commerce on Cloud projects (Adobe-managed PaaS infrastructure) and on-premises projects only."
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 # Adobe Commerce Content and Design Guide
 
-This guide is intended for content designers and merchandisers working in the Adobe Commerce and Magento Open Source Admin. It provides detailed information about content and design features, including the building basic content components. It assumes a basic understanding of the core [!DNL Commerce] configuration, and functionality.
+This guide is primarily intended for content designers and merchandisers working on Adobe Commerce and Magento Open Source projects. It provides detailed information about content and design features, including the building basic content components. It assumes a basic understanding of the core [!DNL Commerce] configuration, and functionality.
+
+On Adobe Commerce as a Cloud Service, design considerations are built into the [storefront](https://experienceleague.adobe.com/en/tools/commerce-storefront/). However, administrators can still configure product image watermarks and transactional emails.
 
 This guide covers:
 

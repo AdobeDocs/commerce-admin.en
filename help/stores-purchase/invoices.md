@@ -3,12 +3,43 @@ title: Invoices
 description: Learn how to create and print invoices to support order processing and customer service operations.
 exl-id: 6141b182-1467-4416-a07f-864333318428
 feature: Invoices, Admin Workspace
+TQID: 'https://experienceleague.adobe.com/EGRiNGxTpww0k17-XeVPyrR5h1WDSZnseov8L-Yej-w'
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+feature_v2:
+  - id: c1256247-af4b-46d8-9dca-0c654ecfa157
+    internal-label: Order Management System
+  - id: d1e21356-0064-4f48-9089-16e3f0dbd2a6
+    internal-label: Storefront
+  - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
+    internal-label: Configuration
+  - id: 591c578b-908e-5b79-a9d3-931dfe60c24c
+    internal-label: Invoices
+  - id: e7dae43f-215c-4cdf-90d3-c5a461a6e669
+    internal-label: Admin tools and workspace
+subfeature_v2:
+  - id: bb2df8be-afdd-4818-b6b5-95ca1dd3bc3a
+    internal-label: Admin workspace
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+topic_v2:
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 ---
 # Invoices
 
 An invoice is a record of the record of payment for an order. Multiple invoices can be [created](#create-an-invoice) for a single order, and each can include as many or as few of the purchased products that you specify. You can also create [print-ready PDF invoices](#print-invoices) as sales documents for your customers.
 
-On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > _Operations_ > **Invoices** to open the _Invoices_ grid and access your created invoices.
+On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > **[!UICONTROL Invoices]** to open the _Invoices_ grid and access your created invoices.
 
 ![Invoices grid](./assets/invoices.png){width="700" zoomable="yes"}
 
@@ -55,7 +86,7 @@ An invoice for the order must be generated before it can be printed. To view or 
 
 **_To invoice an order:_**
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > _[!UICONTROL Operations]_ > **[!UICONTROL Orders]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > **[!UICONTROL Orders]**.
 
 1. Find the sales order with the status of `Processing` in the grid. Then, do the following:
 
@@ -123,7 +154,7 @@ Invoices can be printed individually or as a batch. However, before an invoice c
 
 ### Print a single invoice
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > _[!UICONTROL Operations]_ > **[!UICONTROL Invoices]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > **[!UICONTROL Invoices]**.
 
 1. In the _[!UICONTROL Invoices]_ grid, locate the invoice and click **[!UICONTROL View]** in the _Action_ column.
 
@@ -133,7 +164,7 @@ Invoices can be printed individually or as a batch. However, before an invoice c
 
 ### Print multiple invoices
 
-1. On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > _[!UICONTROL Operations]_ > **[!UICONTROL Invoices]**.
+1. On the _Admin_ sidebar, go to **[!UICONTROL Sales]** > **[!UICONTROL Invoices]**.
 
 1. In the _[!UICONTROL Invoices]_ grid, select the checkbox for each invoice to be printed.
 
@@ -149,7 +180,7 @@ The invoices are saved in a single PDF file that can be sent to a printer or sav
 
 To provide merchants with greater flexibility for partial captures and specialized payment scenarios, the Invoice API supports custom capture amounts using extension attributes.
 
-You can make REST calls to capture a custom amount when creating an invoice.  Use the [`POST V1/order/:orderId/invoice`](https://developer.adobe.com/commerce/webapi/reference/rest/saas/) REST endpoint and specify the custom amount in the `extension_attributes.custom_capture_amount` field of the payload.
+You can make REST calls to capture a custom amount when creating an invoice.  Use the [`POST V1/order/:orderId/invoice`](https://developer.adobe.com/commerce/webapi/reference/rest/saas) REST endpoint and specify the custom amount in the `extension_attributes.custom_capture_amount` field of the payload.
 
 >[!NOTE]
 >
