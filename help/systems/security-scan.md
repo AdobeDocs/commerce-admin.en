@@ -200,7 +200,9 @@ To set up and configure the Security Scan Tool for your Adobe Commerce or Magent
 
 1. Enter the **[!UICONTROL Email Address]** where you want to receive notifications of completed scans and security updates.
 
->![NOTE] You cannot share online access to a site's scans at `https://account.magento.com/scanner/websites/grid/` with other user accounts. To share results, either have each user set up their own scan, or add CC recipients when configuring the automatic scan so they receive the report by email (email recipients will not be able to view the report online).
+>![NOTE]
+>
+>Only the account that set up a site’s scan can view its reports in the [Security Scan dashboard](https://account.magento.com/scanner/websites/grid/). Other users can set up their own scans to view reports online. To share scan reports by email, specify the recipients in the **[!UICONTROL Receive report notifications and security updates at]** field when configuring the automatic scan.
 
     ![Email Address](./assets/scan-notification-email.png){width="400" zoomable="yes"}
 
