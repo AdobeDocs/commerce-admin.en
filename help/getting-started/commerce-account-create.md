@@ -106,9 +106,9 @@ Anyone can create a free [!DNL Commerce] account. The email address that you use
 
 ## Sign in to your [!DNL Commerce] account {#sign-in-to-your-commerce-account}
 
-An Adobe ID is required to access your [!DNL Commerce] account. You must link an Adobe ID using the same email address as your MAGE ID if you fall into either of the following groups:
-- **New License Owners**: Your Commerce license was recently provisioned with a MAGE ID, and you have not yet linked it to an Adobe ID.
-- **Legacy account holders**: You have an older MAGE ID account and have not signed in since August 2022.
+An Adobe ID is required to access your [!DNL Commerce] account. You must link an Adobe ID using the same email address as your MAGEID if you fall into either of the following groups:
+- **New License Owners**: Your Commerce license was recently provisioned with a MAGEID, and you have not yet linked it to an Adobe ID.
+- **Legacy account holders**: You have an older MAGEID account and have not signed in since August 2022.
 
 1. Go to the [[!DNL Commerce] account login page](https://account.magento.com/customer/account/login/).
 
