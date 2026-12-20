@@ -1,3 +1,5 @@
-/_jekyll/ shevtsov@adobe.com
-/help/_includes/templated/ shevtsov@adobe.com
-/help/_includes/backward-incompatible-changes/ shevtsov@adobe.com
+* @keharper
+
+/_jekyll/ @shevtsov_adobe @dshevtsov
+/help/_includes/templated/ @shevtsov_adobe @dshevtsov
+/help/_includes/backward-incompatible-changes/ @shevtsov_adobe @dshevtsov
